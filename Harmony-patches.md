@@ -18,7 +18,9 @@ These checks are still performed for all non-Ploppable RICO prefabs by the Prefi
 ### PrivateBuildingAI.BuildingLoaded
 ushort buildingID, ref Building data, uint version
 
-This is a **Prefix** patch with standard priority, that **may or may not preempt** the original method (can return either **true or false** from the Prefix method).  The original method is preempted (the Prefix returns **false**) if this building's prefab has an active Ploppable RICO Revisited setting, in which case the mod handles the post-loading setup for that building (in place of the original method); otherwise, the Prefix returns **true** (and excution flow continues on to the original method).
+This is a **Prefix** patch with standard priority, that **may or may not preempt** the original method (can return either **true or false** from the Prefix method).
+* The original method is preempted (the Prefix returns **false**) if this building's prefab has an active Ploppable RICO Revisited setting, in which case the mod handles the post-loading setup for that building (in place of the original method).
+* Otherwise, the Prefix returns **true** (and excution flow continues on to the original method).
 
 It is always applied when the mod is running.
 
