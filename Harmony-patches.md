@@ -4,7 +4,7 @@ Ploppable RICO Revisited currently uses Harmony 2.0 (via boformer's [CitiesHarmo
 
 Two patches are applied to this method: A **Prefix** and a **Transpiler**.
 
-The **Prefix** patch has high priority and never preempts the original method (it always returns **true** from the Prefix method).  This patch handles the setup of Ploppable RICO prefabs (including assigning of correct AIs and ItemClasses prior to initialisaton) and is critical to the operation of the mod.
+The **Prefix** patch has high priority and **never preempts** the original method (it always returns **true** from the Prefix method).  This patch handles the setup of Ploppable RICO prefabs (including assigning of correct AIs and ItemClasses prior to initialisaton) and is critical to the operation of the mod.
 
 It should generally be allowed to run before any other Prefix patches in order to ensure that Ploppable RICO prefabs are correctly set up before being manipulated by other mods; otherwise, actions by other mods may be overridden, and/or mods may not correctly identify which prefabs they should apply to (especially where prefab AIs and ItemClasses are changed by this mod, which is quite common).
 
@@ -18,7 +18,7 @@ These checks are still performed for all non-Ploppable RICO prefabs by the Prefi
 ### PrivateBuildingAI.BuildingLoaded
 ushort buildingID, ref Building data, uint version
 
-This is a **Prefix** patch with standard priority, that may or may not preempt the original method (can return either **true or false** from the Prefix method).  The original method is preempted (the Prefix returns **false**) if this building's prefab has an active Ploppable RICO Revisited setting, in which case the mod handles the post-loading setup for that building (in place of the original method); otherwise, the Prefix returns **true** (and excution flow continues on to the original method).
+This is a **Prefix** patch with standard priority, that **may or may not preempt** the original method (can return either **true or false** from the Prefix method).  The original method is preempted (the Prefix returns **false**) if this building's prefab has an active Ploppable RICO Revisited setting, in which case the mod handles the post-loading setup for that building (in place of the original method); otherwise, the Prefix returns **true** (and excution flow continues on to the original method).
 
 It is always applied when the mod is running.
 
@@ -28,7 +28,7 @@ This patch ensures that the building level, household counts, visit counts, and 
 ### BuildingTool.IsImportantBuilding
 BuildingInfo info, ref Building building
 
-This is a **Prefix** patch with standard priority, that may or may not preempt the original method (can return either **true or false** from the Prefix method).  The original method is preempted (the Prefix returns **false** with the original result set to true) if info.m_buildingAI is a Ploppable RICO AI; otherwise, the Prefix returns **true** (and excution flow continues on to the original method).
+This is a **Prefix** patch with standard priority, that **may or may not preempt** the original method (can return either **true or false** from the Prefix method).  The original method is preempted (the Prefix returns **false** with the original result set to true) if info.m_buildingAI is a Ploppable RICO AI; otherwise, the Prefix returns **true** (and excution flow continues on to the original method).
 
 It is always applied when the mod is running and ensures that Ploppable RICO buildings aren't 'trivially' destroyed or replaced (auto-demolished, auto-bulldozed, upgraded, etc.).
 
