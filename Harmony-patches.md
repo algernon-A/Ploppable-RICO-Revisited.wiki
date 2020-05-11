@@ -4,7 +4,7 @@ Ploppable RICO Revisited currently uses Harmony 2.0 (via boformer's [CitiesHarmo
 
 Two patches are applied to this method: A **Prefix** and a **Transpiler**.
 
-The **Prefix** patch has high priority and that never preempts the original method (it always returns **true** from the Prefix method).  This patch handles the setup of Ploppable RICO prefabs (including assigning of correct AIs and ItemClasses prior to initialisaton) and is critical to the operation of the mod.
+The **Prefix** patch has high priority and never preempts the original method (it always returns **true** from the Prefix method).  This patch handles the setup of Ploppable RICO prefabs (including assigning of correct AIs and ItemClasses prior to initialisaton) and is critical to the operation of the mod.
 
 It should generally be allowed to run before any other Prefix patches in order to ensure that Ploppable RICO prefabs are correctly set up before being manipulated by other mods; otherwise, actions by other mods may be overridden, and/or mods may not correctly identify which prefabs they should apply to (especially where prefab AIs and ItemClasses are changed by this mod, which is quite common).
 
