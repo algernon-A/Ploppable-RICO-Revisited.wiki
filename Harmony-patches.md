@@ -1,4 +1,4 @@
-Ploppable RICO Revisited currently uses Harmony 2.0 (via boformer's [CitiesHarmony](https://github.com/boformer/CitiesHarmony)) to deploy the following patches:
+Ploppable RICO Revisited currently uses [Harmony 2.0](https://github.com/pardeike/Harmony) (via boformer's [CitiesHarmony](https://github.com/boformer/CitiesHarmony)) to deploy the following patches:
 # BuildingInfo
 ### BuildingInfo.InitializePrefab
 
