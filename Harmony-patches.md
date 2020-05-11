@@ -1,4 +1,5 @@
 Ploppable RICO Revisited currently uses [Harmony 2.0](https://github.com/pardeike/Harmony) (via boformer's [CitiesHarmony](https://github.com/boformer/CitiesHarmony)) to deploy the following patches:
+
 # BuildingInfo
 ### BuildingInfo.InitializePrefab
 
@@ -16,7 +17,7 @@ These checks are still performed for all non-Ploppable RICO prefabs by the Prefi
 
 # PrivateBuildingAI
 ### PrivateBuildingAI.BuildingLoaded
-ushort buildingID, ref Building data, uint version
+_ushort buildingID, ref Building data, uint version_
 
 This is a **Prefix** patch with standard priority, that **may or may not preempt** the original method (can return either **true or false** from the Prefix method).
 * The original method is preempted (the Prefix returns **false**) if this building's prefab has an active Ploppable RICO Revisited setting, in which case the mod handles the post-loading setup for that building (in place of the original method).
@@ -30,7 +31,7 @@ This is necessary to ensure that all buildings function correctly when RICO (and
 
 # BuildingTool
 ### BuildingTool.IsImportantBuilding
-BuildingInfo info, ref Building building
+_BuildingInfo info, ref Building building_
 
 This is a **Prefix** patch with standard priority, that **may or may not preempt** the original method (can return either **true or false** from the Prefix method).
 * The original method is preempted (the Prefix returns **false** with the original result set to true) if info.m_buildingAI is a Ploppable RICO AI.
