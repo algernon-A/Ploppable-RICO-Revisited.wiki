@@ -1,0 +1,37 @@
+Ploppable RICO Revisited currently uses Harmony 2.0 (via boformer's [CitiesHarmony](https://github.com/boformer/CitiesHarmony)) to deploy the following patches:
+# BuildingInfo
+### BuildingInfo.InitializePrefab
+
+Two patches are applied to this method: A **Prefix** and a **Transpiler**.
+The **Prefix** patch has high priority and that never preempts the original method (it always returns **true** from the Prefix method).  This patch handles the setup of Ploppable RICO prefabs (including assigning of correct AIs and ItemClasses prior to initialisaton) and is critical to the operation of the mod.
+
+It should generally be allowed to run before any other Prefix patches in order to ensure that Ploppable RICO prefabs are correctly set up before being manipulated by other mods; otherwise, actions by other mods may be overridden, and/or mods may not correctly identify which prefabs they should apply to (especially where prefab AIs and ItemClasses are changed by this mod, which is quite common).
+
+The **Transpiler* patch has standard priority and removes two conditional checks from the base method which would otherwise block Ploppable RICO buildings from being initialised; these are the checks for "Private building cannot have manual placement style" and "Private building cannot include roads or other net types.
+
+Obviously, all Ploppable RICO buildings with non-Dummy AI are assigned private building AIs, and so can't be initialised with these checks in place.
+
+These checks are still performed for all non-Ploppable RICO prefabs by the Prefix patch (a 1:1 replacement for the checks removed by the Transpiler); buildings failing those checks will still throw the relevant PrefabException.
+
+# PrivateBuildingAI
+### PrivateBuildingAI.BuildingLoaded
+ushort buildingID, ref Building data, uint version
+
+This is a **Prefix** patch with standard priority, that may or may not preempt the original method (can return either **true or false** from the Prefix method).  The original method is preempted (the Prefix returns **false**) if this building's prefab has an active Ploppable RICO Revisited setting, in which case the mod handles the post-loading setup for that building (in place of the original method); otherwise, the Prefix returns **true** (and excution flow continues on to the original method).
+
+It is always applied when the mod is running.
+
+This patch ensures that the building level, household counts, visit counts, and workplace counts of all existing building intances match the current RICO settings for that prefab, and all existing problem notifications are cleared.  Note that this is necessary to ensure that all buildings function correctly when RICO (and hence prefab) settings are changed after buildings have been placed (this can include service and subservice changes as well - other modders should not assume that buildings governed by this mod will always retain the same m_class).
+
+# BuildingTool
+### BuildingTool.IsImportantBuilding
+BuildingInfo info, ref Building building
+
+This is a **Prefix** patch with standard priority, that may or may not preempt the original method (can return either **true or false** from the Prefix method).  The original method is preempted (the Prefix returns **false** with the original result set to true) if info.m_buildingAI is a Ploppable RICO AI; otherwise, the Prefix returns **true** (and excution flow continues on to the original method).
+
+It is always applied when the mod is running and ensures that Ploppable RICO buildings aren't 'trivially' destroyed or replaced (auto-demolished, auto-bulldozed, upgraded, etc.).
+
+
+
+
+
