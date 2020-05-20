@@ -6,6 +6,9 @@ Ploppable RICO Revisited is a mod for Cities: Skylines, and is published on the 
 * An [overview of what the mod does](https://github.com/algernon-A/Ploppable-RICO-Revisited/wiki/What-Ploppable-RICO-Revisited-does).
 * A video [Beginner's Guide](https://www.youtube.com/watch?v=42wcR4FBEVQ) for the original mod by BonBonB - although this covers the original mod and not this update, it's still relevant.
 
+### Asset creator info
+* [This guide](https://steamcommunity.com/sharedfiles/filedetails/?id=628080291) for the original mod is still valid for this update.
+
 ### Modding info
 * This mod uses [Harmony 2.0](https://github.com/pardeike/Harmony) (via boformer's [CitiesHarmony](https://github.com/boformer/CitiesHarmony)) to apply [these Harmony patches](https://github.com/algernon-A/Ploppable-RICO-Revisited/wiki/Harmony-patches).
 * This mod overrides the building AI for Ploppable RICO buildings with [custom AI classes](https://github.com/algernon-A/Ploppable-RICO-Revisited/wiki/Custom-building-AI).
