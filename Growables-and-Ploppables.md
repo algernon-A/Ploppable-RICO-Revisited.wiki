@@ -17,7 +17,7 @@ The game's implementation of zoning has many limitations, and many people prefer
 Note that this does NOT change the underlying nature of the building; growables placed this way will still be 'growable' buildings according to the game's code and will function accordingly.  The normal limitations on which buildings can be growable (e.g. 4x4 maximum size) still apply, and the normal stats of the buildings remain unchanged from their defaults.
 
 ### Ploppable RICO
-As covered in the introduction, Ploppable RICO's original function was to allow for **R**esidential, **I**ndustrial, **C**ommercial, and **O**ffice buildings larger than 4x4 in size.  Due to the game's limitations around growables, these new larger RICO buildings necessarily had to be ploppable (hence, 'Ploppable RICO').
+Ploppable RICO's original function was to allow for **R**esidential, **I**ndustrial, **C**ommercial, and **O**ffice buildings larger than 4x4 in size.  Due to the game's limitations around growables, these new larger RICO buildings necessarily had to be ploppable (hence, 'Ploppable RICO').
 
 In order to do its job, Ploppable RICO has to change building types (e.g. changing a park into an office, or a monument into a factory, etc.) and stats (such as level, number of households/workplaces, pollution, etc.).  These abilities are extended to the user through the mod's settings panel, enabling customisation of each building.
 
