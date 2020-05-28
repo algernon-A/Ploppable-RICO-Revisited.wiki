@@ -19,9 +19,9 @@ Version 2.0 of Ploppable RICO Revisited also added support for the user to desig
 
 This means that Ploppable RICO Revisited can be used to modify some or all of your existing growables (changing their stats, or even their type) without you having to manually plop each and every individual building.
 
-However, please note: if you take an existing growable building, and convert it to a Ploppable RICO building without ensuring that the 'Growable' option is selected in the Ploppable RICO settings for that building - then that building will now be a **Ploppable**, NOT a **Growable**!
+However, please note: if you take an existing growable building, and convert it to a Ploppable RICO building without ensuring that the 'Growable' option is selected in the Ploppable RICO settings for that building - then that building will now be a **Ploppable**, NOT a **Growable**!  Without the 'growable' option, that building won't spawn or grow naturally any more (instead requiring manual placement by the player), and won't be recognised as a growable building by mods that only work with growable buildings (such as Building Themes and Plop the Growables - see below).
 
-# Other mods
+## Other mods
 ### Building Themes
 The Building Themes mod provides a mechanism to help further manage which specific growable buildings grow where, by allowing you to designate which collections ('Themes') of buildings can grow in which districts.
 
