@@ -1,0 +1,24 @@
+Cities: Skylines has two basic building types: Growables and Ploppables.
+
+### Growables
+**Growable** buildings are those that spawn (and upgrade) automatically, without direct player intervention.  These are the Residential, Industrial, Commercial and Office buildings that grow on the zones that you place in the game.  Note that you don't place these buildings individually; you tell them in which areas they can grow (by designating zoning), and then they grow by themselves.  They can also upgrade to higher-level buildings of the same type (the 'make historical' option will prevent them from upgrading *visually*, but they will still 'invisibly' upgrade).
+
+Growable buildings are limited by the game to a maximum of 4x4 tiles in size.
+
+
+### Ploppables
+**Ploppable** buildings are those that you, as a player, place individually.  All your service buildings fall into this category.  Eduction, parks, healthcare, police, firefighting, water and sewerage buildings, waste management, transportation, and so on and so on....  unlike growables, these buildings cannot spawn by themselves, and they never upgrade.
+
+Ploppable buildings can be much larger than growable buildings.
+
+### Plop the Growables
+The game's implementation of zoning has many limitations, and many people prefer to be able to manually place growable buildings.  The 'Plop the Growables' mod addresses this by adding the ability to manually place individual growable buildings and lets them 'survive' outside of zoned areas.
+
+Note that this does NOT change the underlying nature of the building; growables placed this way will still be 'growable' buildings according to the game's code and will function accordingly.  The normal limitations on which buildings can be growable (e.g. 4x4 maximum size) still apply, and the normal stats of the buildings remain unchanged from their defaults.
+
+### Ploppable RICO
+As covered in the introduction, Ploppable RICO's original function was to allow for **R**esidential, **I**ndustrial, **C**ommercial, and **O**ffice buildings larger than 4x4 in size.  Due to the game's limitations around growables, these new larger RICO buildings necessarily had to be ploppable (hence, 'Ploppable RICO').
+
+In order to do its job, Ploppable RICO has to change building types (e.g. changing a park into an office, or a monument into a factory, etc) and stats (such as level, number of households/workplaces, pollution, etc.).  These abilities are extended to the user through the mod's settings panel, enabling customisation of each building.
+
+Version 2.0 of Ploppable RICO Revisited also added support for the user to designate buildings with Ploppable RICO settings to be growable (if the meet the normal game requirements to be growable buildings, e.g. the 4x4 maximum size).  Buildings with this designation will then spawn and grow normally like any growable building, while still being able to be manually selected and plopped from the Ploppable RICO tool (noting that, like any growable, it will quickly despawn unless you've either placed in into a zone of the correct type, or are using 'Plop the Growables').
