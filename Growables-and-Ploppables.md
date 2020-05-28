@@ -5,11 +5,16 @@ Cities: Skylines has two basic building types: Growables and Ploppables.
 
 Growable buildings are limited by the game to a maximum of 4x4 tiles in size.
 
-
 ### Ploppables
 **Ploppable** buildings are those that you, as a player, place individually.  All your service buildings fall into this category.  Eduction, parks, healthcare, police, firefighting, water and sewerage buildings, waste management, transportation, and so on and so on....  unlike growables, these buildings cannot spawn by themselves, and they never upgrade.
 
 Ploppable buildings can be much larger than growable buildings.
+
+# Mods
+### Builidng Themes
+The Building Themes mod provides a mechanism to help further manage which specific growable buildings grow where, by allowing you to designate which collections ('Themes') of buildings can grow in which districts.
+
+Building Themes only works with growable buildings (naturally, as there's no need for such a control mechanism for buildings that are manually placed by the player).  If you have a growable building in a theme, and then convert that growable to a Ploppable RICO building (and don't select the 'growable' checkbox in that building's Ploppable RICO settings), then it will no longer be recognised by Building Themes as a growable building (this is correct behaviour, as the building will no longer be growable).
 
 ### Plop the Growables
 The game's implementation of zoning has many limitations, and many people prefer to be able to manually place growable buildings.  The 'Plop the Growables' mod addresses this by adding the ability to manually place individual growable buildings and lets them 'survive' outside of zoned areas.
