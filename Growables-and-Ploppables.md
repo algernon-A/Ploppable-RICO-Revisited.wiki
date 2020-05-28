@@ -8,18 +8,7 @@ Growable buildings are limited by the game to a maximum of 4x4 tiles in size.
 ### Ploppables
 **Ploppable** buildings are those that you, as a player, place individually.  All your service buildings fall into this category.  Eduction, parks, healthcare, police, firefighting, water and sewerage buildings, waste management, transportation, and so on and so on....  unlike growables, these buildings cannot spawn by themselves, and they never upgrade.
 
-Ploppable buildings can be much larger than growable buildings.
-
-# Mods
-### Building Themes
-The Building Themes mod provides a mechanism to help further manage which specific growable buildings grow where, by allowing you to designate which collections ('Themes') of buildings can grow in which districts.
-
-Building Themes only works with growable buildings (naturally, as there's no need for such a control mechanism for buildings that are manually placed by the player).  If you have a growable building in a theme, and then convert that growable to a Ploppable RICO building (and don't select the 'growable' checkbox in that building's Ploppable RICO settings), then it will no longer be recognised by Building Themes as a growable building (this is correct behaviour, as the building is no longer growable, and hence is no longer covered by Building Themes).
-
-### Plop the Growables
-The game's implementation of zoning has many limitations, and many people prefer to be able to manually place growable buildings.  The 'Plop the Growables' mod addresses this by adding the ability to manually place individual growable buildings and lets them 'survive' outside of zoned areas.
-
-Note that this does NOT change the underlying nature of the building; growables placed this way will still be 'growable' buildings according to the game's code and will function accordingly.  The normal limitations on which buildings can be growable (e.g. 4x4 maximum size) still apply, and the normal stats of the buildings remain unchanged from their defaults.
+Ploppable buildings can be much larger than growable buildings and aren't limited to the 4x4 maximum size for growables.
 
 ### Ploppable RICO
 Ploppable RICO's original function was to allow for **R**esidential, **I**ndustrial, **C**ommercial, and **O**ffice buildings larger than 4x4 in size.  Due to the game's limitations around growables, these new larger RICO buildings necessarily had to be ploppable (hence, 'Ploppable RICO').
@@ -29,3 +18,17 @@ In order to do its job, Ploppable RICO has to change building types (e.g. changi
 Version 2.0 of Ploppable RICO Revisited also added support for the user to designate buildings with Ploppable RICO settings to be growable (if the meet the normal game requirements to be growable buildings, e.g. the 4x4 maximum size).  Buildings with this designation will then spawn and grow normally like any growable building, while still being able to be manually selected and plopped from the Ploppable RICO tool (noting that, like any growable, it will quickly despawn unless you've either placed in into a zone of the correct type, or are using 'Plop the Growables').
 
 This means that Ploppable RICO Revisited can be used to modify some or all of your existing growables (changing their stats, or even their type) without you having to manually plop each and every individual building.
+
+However, please note: if you take an existing growable building, and convert it to a Ploppable RICO building without ensuring that the 'Growable' option is selected in the Ploppable RICO settings for that building - then that building will now be a **Ploppable**, NOT a **Growable**!
+
+# Other mods
+### Building Themes
+The Building Themes mod provides a mechanism to help further manage which specific growable buildings grow where, by allowing you to designate which collections ('Themes') of buildings can grow in which districts.
+
+Building Themes only works with growable buildings (naturally, as there's no need for such a control mechanism for buildings that are manually placed by the player).  If you have a growable building in a theme, and then convert that growable to a Ploppable RICO building (and don't select the 'growable' checkbox in that building's Ploppable RICO settings), then it will no longer be recognised by Building Themes as a growable building (this is correct behaviour, as the building is no longer growable, and hence can no longer be managed by Building Themes).
+
+### Plop the Growables
+The game's implementation of zoning has many limitations, and many people prefer to be able to manually place growable buildings.  The 'Plop the Growables' mod addresses this by adding the ability to manually place individual growable buildings and lets them 'survive' outside of zoned areas.
+
+Note that this does NOT change the underlying nature of the building; growables placed this way will still be 'growable' buildings according to the game's code and will function accordingly.  The normal limitations on which buildings can be growable (e.g. 4x4 maximum size) still apply, and the normal stats of the buildings remain unchanged from their defaults.
+
