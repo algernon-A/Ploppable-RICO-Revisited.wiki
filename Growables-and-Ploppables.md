@@ -10,18 +10,23 @@ Growable buildings are limited by the game to a maximum of 4x4 tiles in size.
 
 Ploppable buildings can be much larger than growable buildings and aren't limited to the 4x4 maximum size for growables.
 
+Note - a building can either be Ploppable or Growable - but not both!
+
 ### Ploppable RICO
 Ploppable RICO's original function was to allow for **R**esidential, **I**ndustrial, **C**ommercial, and **O**ffice buildings larger than 4x4 in size.  Due to the game's limitations around growables, these new larger RICO buildings necessarily had to be ploppable (hence, 'Ploppable RICO').
 
 In order to do its job, Ploppable RICO has to change building types (e.g. changing a park into an office, or a monument into a factory, etc.) and stats (such as level, number of households/workplaces, pollution, etc.).  These abilities are extended to the user through the mod's settings panel, enabling customisation of each building.
 
-Version 2.0 of Ploppable RICO Revisited also added support for the user to designate buildings with Ploppable RICO settings to be growable (if the meet the normal game requirements to be growable buildings, e.g. the 4x4 maximum size).  Buildings with this designation will then spawn and grow normally like any growable building, while still being able to be manually selected and plopped from the Ploppable RICO tool (noting that, like any growable, it will quickly despawn unless you've either placed in into a zone of the correct type, or are using 'Plop the Growables').
+Originally, Ploppable RICO buildings were just that - Ploppable.  If you created RICO settings for a building that was already growable, then it would no longer be growable and become a ploppable instead.
+
+### Ploppable RICO Revisited growables
+Version 2.0 of Ploppable RICO Revisited added support for the user to designate buildings with Ploppable RICO settings to be growable (if they meet the normal game requirements to be growable buildings, e.g. the 4x4 maximum size).  Buildings with this designation will then spawn and grow normally like any growable building, while still being able to be manually selected and plopped from the Ploppable RICO tool (noting that, like any growable, it will quickly despawn unless you've either placed in into a zone of the correct type, or are using 'Plop the Growables').
 
 This means that Ploppable RICO Revisited can be used to modify some or all of your existing growables (changing their stats, or even their type) without you having to manually plop each and every individual building.
 
-However, please note: if you take an existing growable building, and convert it to a Ploppable RICO building without ensuring that the 'Growable' option is selected in the Ploppable RICO settings for that building - then that building will now be a **Ploppable**, NOT a **Growable**!  Without the 'growable' option, that building won't spawn or grow naturally any more (instead requiring manual placement by the player), and won't be recognised as a growable building by mods that only work with growable buildings (such as Building Themes and Plop the Growables - see below).
+**NOTE**: if you take an existing growable building, and convert it to a Ploppable RICO building without ensuring that the 'growable' option is selected in the Ploppable RICO Revisited settings for that building - then that building will now be a **ploppable**, NOT a **growable**!  Without the 'growable' option, that building won't spawn or grow naturally any more (instead requiring manual placement by the player), and won't be recognised as a growable building by mods that only work with growable buildings (such as Building Themes and Plop the Growables - see below).
 
-From version 2.1 of Ploppable RICO Revisited, when you create new RICO settings for an existing Growable building, the 'growable' option will be pre-set for you.
+From version 2.1 of Ploppable RICO Revisited, when you create new RICO settings for an existing growable building, the 'growable' option will be pre-set for you.
 
 ## Other mods
 ### Building Themes
