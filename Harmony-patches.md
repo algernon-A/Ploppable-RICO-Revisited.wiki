@@ -39,7 +39,9 @@ This is a **Prefix** patch with standard priority, that **may or may not preempt
 
 It is always applied when the mod is running and ensures that Ploppable RICO buildings aren't 'trivially' destroyed or replaced (auto-demolished, auto-bulldozed, upgraded, etc.).
 
+# UnlockingPanel
+### UnlockingPanel.RefreshMonumentsPanel
 
+This is a **Prefix** patch with standard priority that **preempts** the original method (returns **false** from the Prefix method); however, it calls the (unaltered) original method directly from within the patch.
 
-
-
+This patch simply calls the original method within an exception catcher, in order to prevent the game crash (hang) that occurs when no valid monument buildings are found during game load (either because they've been converted to RICO buildings with this mod, skipped via the Loading Screen Mod's prefab skipping feature, or both).
