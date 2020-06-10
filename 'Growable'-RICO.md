@@ -1,0 +1,15 @@
+In addition to its historical purpose of enabling and customising RICO buildings larger than the maximum size for growable buildings, Ploppable RICO Revisited versions 2.0 and later also add the ability to designate buildings as growable (or not).
+
+### Growable building restrictions
+Due to game limitations, there are two important restrictions on which buildings can be designated as growable:
+* A growable building **CANNOT** exceed a 4x4 tile footprint (i.e. cannot be longer than 4 tiles in any horizontal dimension).
+* A growable building **CANNOT** include any net assets (e.g. paths or roads - including the invisible paths found in assets such as public transport buildings).
+
+If you can't see the 'growable' checkbox in the RICO settings panel for a building, it means that that building is not eligible to be growable for one of the above reasons (typically the first, as the second case is much rarer).
+
+## Growable building behaviour
+Eligible buildings with Ploppable RICO Revisited settings with the 'growable' option selected will be seen and treated by the game as an ordinary growable building.  They will spawn naturally in zoning of the relevant type: from empty zones (for buildings set as level 1) and/or via upgrading of existing buildings (for buildings set as level 2 and higher).  They will also level-up and upgrade to other buildings in accordance with base-game growable behaviour (note that the 'make historical' checkbox can be used, as with any other growable building, to allow the building to continue to level up without changing into a different building in the process).
+
+These buildings will still be visible in, and placeable from, the Ploppable RICO Revisited tool panel; but note that otherwise, the normal restrictions still apply.  By default, if you place one of these buildings outside of a relevant zone, it will quickly despawn, and unless you mark the building with 'Make Historical' (or the building is already the maximum level for its category) it will be liable to upgrade itself into a different building.
+
+The mod 'Plop the Growables' can be used in conjunction with Ploppable RICO Revisited to change the behaviour of plopped growables, including enabling them to survive outside of relevant zoning, and optionally marking all plopped growables with 'Make Historical' by default (to save you having to do so manually).
