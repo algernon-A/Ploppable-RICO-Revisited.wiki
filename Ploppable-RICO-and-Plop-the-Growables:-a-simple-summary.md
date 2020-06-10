@@ -13,4 +13,4 @@ This is a quick introductory summary of the use of these two mods.  For more det
 * You can also use Ploppable RICO Revisited to create your own RICO settings for ploppable buildings that come without them.
 
 ### Next level of advanced use:
-* You can use Ploppable RICO Revisited to to modify growable buildings (including changing type, e.g. from commercial to office). BUT, if you want to keep using them as a growable, then normal growable rules apply, so you may (probably) want to also use Plop the Growables as well (to manage the 'growable' part of things).
+* You can use Ploppable RICO Revisited to to [modify growable buildings](https://github.com/algernon-A/Ploppable-RICO-Revisited/wiki/'Growable'-RICO) (including changing type, e.g. from commercial to office). BUT, if you want to keep using them as a growable, then normal growable rules apply, so you may (probably) want to also use Plop the Growables as well (to manage the 'growable' part of things).
