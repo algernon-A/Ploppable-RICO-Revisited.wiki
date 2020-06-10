@@ -7,7 +7,13 @@ Due to game limitations, there are two important restrictions on which buildings
 
 If you can't see the 'growable' checkbox in the RICO settings panel for a building, it means that that building is not eligible to be growable for one of the above reasons (typically the first, as the second case is much rarer).
 
-## Growable building behaviour
+### Uses for the growable function
+The primary use of the growable function is to customise your growable buildings.  Apart from changing stats such as the number of households or workplaces in the building, you can also change other aspects, too.  Examples include:
+* Change the building's level: useful when you feel that a workshop asset's default level doesn't match with your view of what it should be for that type of building, or how it fits in your city.
+* Change the building's subservice: maybe you feel that a particular commercial building on the workshop should be something other than generic commercial - change that nightclub into a leisure building, or that souvenir shop into a tourist building.  Perhaps you like the look of that oil processing building but don't want to mess with specialised industry - turn it into a generic industrial building.  That organic cafe should probably be an eco-commercial building, too... and so on.
+* Change the building's service: Maybe you want that office building to be a commercial building instead, or vice-versa.  Maybe that wall-to-wall commercial would suit you better as residential. Go for it!
+
+### Growable building behaviour
 Eligible buildings with Ploppable RICO Revisited settings with the 'growable' option selected will be seen and treated by the game as an ordinary growable building.  They will spawn naturally in zoning of the relevant type: from empty zones (for buildings set as level 1) and/or via upgrading of existing buildings (for buildings set as level 2 and higher).  They will also level-up and upgrade to other buildings in accordance with base-game growable behaviour (note that the 'make historical' checkbox can be used, as with any other growable building, to allow the building to continue to level up without changing into a different building in the process).
 
 These buildings will still be visible in, and placeable from, the Ploppable RICO Revisited tool panel; but note that otherwise, the normal restrictions still apply.  By default, if you place one of these buildings outside of a relevant zone, it will quickly despawn, and unless you mark the building with 'Make Historical' (or the building is already the maximum level for its category) it will be liable to upgrade itself into a different building.
