@@ -1,6 +1,6 @@
-This is a quick summary of the use of these two mods.  For more details, please see [Growables and Ploppables](https://github.com/algernon-A/Ploppable-RICO-Revisited/wiki/Growables-and-Ploppables).
-
 Ploppable RICO Revisited and Plop the Growables are two different mods that, while they do have some overlaps between them, ultimately serve different purposes (and even work well together to complement each other).
+
+This is a quick introductory summary of the use of these two mods.  For more details, please see [Growables and Ploppables](https://github.com/algernon-A/Ploppable-RICO-Revisited/wiki/Growables-and-Ploppables).
 
 ### The basics:
 * For hand-placing Growable buildings, use Plop the Growables (you'll also need Find It to actually find and place the growables - Plop the Growables will make them function properly once placed).
