@@ -13,6 +13,8 @@ The primary use of the growable function is to customise your growable buildings
 * Change the building's subservice: maybe you feel that a particular commercial building on the workshop should be something other than generic commercial - change that nightclub into a leisure building, or that souvenir shop into a tourist building.  Perhaps you like the look of that oil processing building but don't want to bother with specialised industry - turn it into a generic industrial building.  That organic cafe should probably be an eco-commercial building, too... and so on.
 * Change the building's service: Maybe you want that office building to be a commercial building instead, or vice-versa.  Maybe that wall-to-wall commercial would suit you better as residential. Go for it!
 
+Of course, there are other uses for this function too, including converting smaller unique buildings (or even service buildings) to growables, if you find some that you think would work well in that role.
+
 ### Growable building behaviour
 Eligible buildings with Ploppable RICO Revisited settings with the 'growable' option selected will be seen and treated by the game as an ordinary growable building.  They will spawn naturally in zoning of the relevant type: from empty zones (for buildings set as level 1) and/or via upgrading of existing buildings (for buildings set as level 2 and higher).  They will also level-up and upgrade to other buildings in accordance with base-game growable behaviour (note that the 'make historical' checkbox can be used, as with any other growable building, to allow the building to continue to level up without changing into a different building in the process).
 
