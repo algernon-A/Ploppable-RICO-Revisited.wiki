@@ -21,3 +21,6 @@ Eligible buildings with Ploppable RICO Revisited settings with the 'growable' op
 These buildings will still be visible in, and placeable from, the Ploppable RICO Revisited tool panel; but note that otherwise, the normal restrictions still apply.  By default, if you place one of these buildings outside of a relevant zone, it will quickly despawn, and unless you mark the building with 'Make Historical' (or the building is already the maximum level for its category) it will be liable to upgrade itself into a different building.
 
 The mod '[Plop the Growables](https://steamcommunity.com/sharedfiles/filedetails/?id=924884948)' can be used in conjunction with Ploppable RICO Revisited to change the behaviour of plopped growables, including enabling them to survive outside of relevant zoning, and optionally marking all plopped growables with 'Make Historical' by default (to save you having to do so manually).
+
+### Deactivating growables
+The reverse also applies too - if you take an existing growable building and apply Ploppable RICO Revisited settings to it, and *de-select* the 'growable' option, then that building will no longer be growable - it will no longer spawn on its own, and will only be placeable in your city via Ploppable RICO (or via Find It's Ploppable RICO integration).
