@@ -20,7 +20,7 @@ In order to do its job, Ploppable RICO has to change building types (e.g. changi
 Originally, Ploppable RICO buildings were just that - Ploppable.  If you created RICO settings for a building that was already growable, then it would no longer be growable and become a ploppable instead.
 
 ### Ploppable RICO Revisited growables
-Version 2.0 of Ploppable RICO Revisited added support for the user to designate buildings with Ploppable RICO settings to be growable (if they meet the normal game requirements to be growable buildings, e.g. the 4x4 maximum size).  Buildings with this designation will then spawn and grow normally like any growable building, while still being able to be manually selected and plopped from the Ploppable RICO tool (noting that, like any growable, it will quickly despawn unless you've either placed in into a zone of the correct type, or are using 'Plop the Growables').
+Version 2.0 of Ploppable RICO Revisited added support for the user to [designate buildings with Ploppable RICO settings to be growable] (https://github.com/algernon-A/Ploppable-RICO-Revisited/wiki/'Growable'-RICO) (if they meet the normal game requirements to be growable buildings, e.g. the 4x4 maximum size).  Buildings with this designation will then spawn and grow normally like any growable building, while still being able to be manually selected and plopped from the Ploppable RICO tool (noting that, like any growable, it will quickly despawn unless you've either placed in into a zone of the correct type, or are using 'Plop the Growables').
 
 This means that Ploppable RICO Revisited can be used to modify some or all of your existing growables (changing their stats, or even their type) without you having to manually plop each and every individual building.
 
