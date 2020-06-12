@@ -1,6 +1,6 @@
 This is the home page for the Ploppable RICO Revisited documentation wiki.
 
-Ploppable RICO Revisited is a mod for Cities: Skylines, and is published on the Steam Workshop at [https://steamcommunity.com/sharedfiles/filedetails/?id=2016920607](https://steamcommunity.com/sharedfiles/filedetails/?id=2016920607).
+Ploppable RICO Revisited is a mod for Cities: Skylines, and is published on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2016920607).
 
 ### User info
 * An [overview of what the mod does](https://github.com/algernon-A/Ploppable-RICO-Revisited/wiki/What-Ploppable-RICO-Revisited-does).
