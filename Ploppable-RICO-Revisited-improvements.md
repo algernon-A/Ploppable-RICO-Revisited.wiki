@@ -9,6 +9,7 @@ This is a quick summary of the key differences of Ploppable RICO Revisited vs th
 * Correctly updates residential household counts on level load, including failsafes for when cities are operating close to internal game limits.
 * Supports Ryuichi Kaminogi's [RICO Settings for Modern Japan CCP](https://steamcommunity.com/sharedfiles/filedetails/?id=2035770233).
 * Improved settings editor with multiple enhancements, including additonal filtering options, auto-updating fields, and the ability to see and edit workforce education breakdowns.
+* UI performance improvements.
 * More resilient to configuration file errors or errors caused by faulty assets.
 * Doesn't break the asset editor.
 * Extensible translation framework, with preset translations for English, Chinese (Traditional), and Chinese (Simplified).
