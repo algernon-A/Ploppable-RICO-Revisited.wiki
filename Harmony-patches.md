@@ -3,7 +3,7 @@ Ploppable RICO Revisited currently uses [Harmony 2.0](https://github.com/pardeik
 # BuildingInfo
 ### BuildingInfo.InitializePrefab
 
-Two patches are applied to this method: A **Prefix** and a **Transpiler**.
+Thee patches are applied to this method: A **Prefix**, a **Transpiler**, and a **Postfix**.
 
 The **Prefix** patch has high priority and **never preempts** the original method (it always returns **true** from the Prefix method).  This patch handles the setup of Ploppable RICO prefabs (including assigning of correct AIs and ItemClasses prior to initialisaton) and is critical to the operation of the mod.
 
@@ -14,6 +14,8 @@ The **Transpiler** patch has standard priority and removes two conditional check
 Obviously, all Ploppable RICO buildings with non-Dummy AI are assigned private building AIs, and so can't be initialised with these checks in place.
 
 These checks are still performed for all non-Ploppable RICO prefabs by the Prefix patch (a 1:1 replacement for the checks removed by the Transpiler); buildings failing those checks will still throw the relevant PrefabException.
+
+The **Postfix** patch simply checks that the prefab has successfully completed initialisation (e.g. a PrefabException hasn't been thrown due to a bad asset or a missing dependency).  Prefabs that don't successfully complete are removed from Ploppable RICO Revisited's prefab lists upon completion of level loading.
 
 # PrivateBuildingAI
 ### PrivateBuildingAI.BuildingLoaded
