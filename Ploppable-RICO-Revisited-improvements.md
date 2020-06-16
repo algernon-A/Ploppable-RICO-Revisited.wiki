@@ -14,3 +14,4 @@ This is a quick summary of the key differences of Ploppable RICO Revisited vs th
 * Doesn't break the asset editor.
 * Extensible translation framework, with preset translations for English, Chinese (Traditional), and Chinese (Simplified).
 * Improved logging and more consistent error messages when something *does* go wrong.
+* Extensive code revision, cleanup and refactoring.
