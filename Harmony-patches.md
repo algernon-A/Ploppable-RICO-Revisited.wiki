@@ -93,6 +93,8 @@ _ushort buildingID, ref Building buildingData, ref Building.Frame frameData_
 
 This is a **Transpiler** patch that replaces calls to `CheckZoning` with calls to a custom method; the custom method implements the [Growable buildings can survive outside of the correct zone](https://github.com/algernon-A/Ploppable-RICO-Revisited/wiki/Options-panel:-growable-options#growable-buildings-can-survive-outside-of-the-correct-zone) functionality.
 
+If the building in question isn't covered by the relevant options setting, the custom method will then call the original `CheckZoning` method.
+
 It's done this way (changing calls with a Transpiler instead of simply using a Prefix patch on `CheckZoning` itself) for compatibility with the 81 Tiles Mod, which uses cope's detours(!) to detour Building.CheckZoning, preventing execution of direct Harmony patches.
 
 # ResidentialBuildingAI
