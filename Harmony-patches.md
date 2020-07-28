@@ -23,6 +23,16 @@ _ref BuildingInfo info, Vector3 position, float angle, int relocating, bool need
 
 This is a **Postfix** patch with standard priority.  This patch implements the [Instantly plop growable buildings (no construction)](https://github.com/algernon-A/Ploppable-RICO-Revisited/wiki/Options-panel:-growable-options#instantly-plop-growable-buildings-no-construction) and the [Make all plopped growables historical](https://github.com/algernon-A/Ploppable-RICO-Revisited/wiki/Options-panel:-growable-options#make-all-plopped-growables-historical) functions.
 
+### BuildingTool.IsImportantBuilding
+_BuildingInfo info, ref Building building_
+
+This is a **Prefix** patch with standard priority, that **may or may not preempt** the original method (can return either **true or false** from the Prefix method).
+* The original method is preempted (the Prefix returns **false** with the original result set to true) if info.m_buildingAI is a Ploppable RICO AI.
+* Otherwise, the Prefix returns **true** (and excution flow continues on to the original method).
+
+It is always applied when the mod is running and ensures that Ploppable RICO buildings aren't 'trivially' destroyed or replaced (auto-demolished, auto-bulldozed, upgraded, etc.).
+
+
 # PrivateBuildingAI
 ### PrivateBuildingAI.BuildingLoaded
 _ushort buildingID, ref Building data, uint version_
@@ -36,16 +46,6 @@ It is always applied when the mod is running.
 This patch ensures that the building level, household counts, visit counts, and workplace counts of all existing building intances match the current RICO settings for that prefab, and all existing problem notifications are cleared.
 
 This is necessary to ensure that all buildings function correctly when RICO (and hence prefab) settings are changed after buildings have been placed (this can include service and subservice changes as well - other modders should not assume that buildings governed by this mod will always retain the same m_class).
-
-# BuildingTool
-### BuildingTool.IsImportantBuilding
-_BuildingInfo info, ref Building building_
-
-This is a **Prefix** patch with standard priority, that **may or may not preempt** the original method (can return either **true or false** from the Prefix method).
-* The original method is preempted (the Prefix returns **false** with the original result set to true) if info.m_buildingAI is a Ploppable RICO AI.
-* Otherwise, the Prefix returns **true** (and excution flow continues on to the original method).
-
-It is always applied when the mod is running and ensures that Ploppable RICO buildings aren't 'trivially' destroyed or replaced (auto-demolished, auto-bulldozed, upgraded, etc.).
 
 # UnlockingPanel
 ### UnlockingPanel.RefreshMonumentsPanel
