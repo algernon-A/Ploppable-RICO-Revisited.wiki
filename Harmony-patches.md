@@ -17,6 +17,12 @@ These checks are still performed for all non-Ploppable RICO prefabs by the Prefi
 
 The **Postfix** patch simply checks that the prefab has successfully completed initialisation (e.g. a PrefabException hasn't been thrown due to a bad asset or a missing dependency).  Prefabs that don't successfully complete are removed from Ploppable RICO Revisited's prefab lists upon completion of level loading.
 
+# BuildingTool
+### BuildingTool.CreateBuilding
+_ref BuildingInfo info, Vector3 position, float angle, int relocating, bool needMoney, bool fixedHeight_
+
+This is a **Postfix** patch with standard priority.  This patch implements the [Instantly plop growable buildings (no construction)](https://github.com/algernon-A/Ploppable-RICO-Revisited/wiki/Options-panel:-growable-options#instantly-plop-growable-buildings-no-construction) and the [Make all plopped growables historical](https://github.com/algernon-A/Ploppable-RICO-Revisited/wiki/Options-panel:-growable-options#make-all-plopped-growables-historical) functions.
+
 # PrivateBuildingAI
 ### PrivateBuildingAI.BuildingLoaded
 _ushort buildingID, ref Building data, uint version_
