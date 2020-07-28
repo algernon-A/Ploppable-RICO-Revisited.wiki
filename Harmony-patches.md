@@ -3,7 +3,7 @@ Ploppable RICO Revisited currently uses [Harmony 2.0](https://github.com/pardeik
 # BuildingInfo
 ### BuildingInfo.InitializePrefab
 
-Thee patches are applied to this method: A **Prefix**, a **Transpiler**, and a **Postfix**.
+Thee patches are applied to this method: a **Prefix**, a **Transpiler**, and a **Postfix**.
 
 The **Prefix** patch has high priority and **never preempts** the original method (it always returns **true** from the Prefix method).  This patch handles the setup of Ploppable RICO prefabs (including assigning of correct AIs and ItemClasses prior to initialisaton) and is critical to the operation of the mod.
 
