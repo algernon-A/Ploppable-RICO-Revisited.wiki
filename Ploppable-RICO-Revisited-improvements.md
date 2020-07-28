@@ -7,7 +7,7 @@ This is a quick summary of the key differences of Ploppable RICO Revisited vs th
 * Multiple bugfixes, including no more NullReferenceExceptions caused by bad assets or by not owning required DLC.
 * Fixed the Realistic Population mod integration setting broken in the original.
 * Fixed the pollution effects setting broken in the original.
-* Correctly updates residential household counts on level load, including failsafes for when cities are operating close to internal game limits.
+* (Optional) correctly updates residential household counts on level load, including failsafes for when cities are operating close to internal game limits.
 * Supports Ryuichi Kaminogi's [RICO Settings for Modern Japan CCP](https://steamcommunity.com/sharedfiles/filedetails/?id=2035770233).
 * Improved settings editor with multiple enhancements, including additonal filtering options, auto-updating fields, and the ability to see and edit workforce education breakdowns.
 * UI performance improvements.
