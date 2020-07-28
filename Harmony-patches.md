@@ -91,15 +91,20 @@ This is necessary to ensure that all buildings function correctly when RICO (and
 ### PrivateBuildingAI.SimulationStep
 _ushort buildingID, ref Building buildingData, ref Building.Frame frameData_
 
-This is a **Transpiler** patch that replaces the following code with a call to a custom method:
+This is a **Transpiler** patch that replaces calls to `CheckZoning` with calls to a custom method; the custom method implements the [Growable buildings can survive outside of the correct zone](https://github.com/algernon-A/Ploppable-RICO-Revisited/wiki/Options-panel:-growable-options#growable-buildings-can-survive-outside-of-the-correct-zone) functionality.
+
+It's done this way (changing calls with a Transpiler instead of simply using a Prefix patch on `CheckZoning` itself) for compatibility with the 81 Tiles Mod, which uses cope's detours(!) to detour Building.CheckZoning, preventing execution of direct Harmony patches.
 
 # ResidentialBuildingAI
 ### ResidentialBuildingAI.SimulationStep
 _ushort buildingID, ref Building buildingData, ref Building.Frame frameData_
 
-This is a **Transpiler** patch that replaces calls to `CheckZoning` with calls to a custom method; the custom method implements the [Growable buildings can survive outside of the correct zone](https://github.com/algernon-A/Ploppable-RICO-Revisited/wiki/Options-panel:-growable-options#growable-buildings-can-survive-outside-of-the-correct-zone) functionality.
-
-It's done this way (changing calls with a Transpiler instead of simply using a Prefix patch on `CheckZoning` itself) for compatibility with the 81 Tiles Mod, which uses cope's detours(!) to detour Building.CheckZoning, preventing execution of direct Harmony patches.
+This is a **Transpiler** patch that replaces the following code with a call to a custom method:
+```
+buildingData.m_flags |= Building.Flags.Demolishing;
+instance.m_currentBuildIndex++;
+```
+The custom method implements the [Growable buildings can survive without required district specializations](https://github.com/algernon-A/Ploppable-RICO-Revisited/wiki/Options-panel:-growable-options#growable-buildings-can-survive-without-required-district-specializations) functionality.
 
 # UnlockingPanel
 ### UnlockingPanel.RefreshMonumentsPanel
