@@ -1,5 +1,7 @@
 [Ploppable RICO Revisited](https://steamcommunity.com/sharedfiles/filedetails/?id=2016920607) and [Plop the Growables](https://steamcommunity.com/sharedfiles/filedetails/?id=924884948) are two different mods that, while they do have some overlaps between them, ultimately serve different purposes (and even work well together to complement each other).
 
+# NOTE: THIS PAGE IS NOW OBSOLETE AS OF PLOPPABLE RICO REVISITED 2.3.
+
 This is a quick introductory summary of the use of these two mods.  For more details, please see [Growables and Ploppables](https://github.com/algernon-A/Ploppable-RICO-Revisited/wiki/Growables-and-Ploppables).
 
 ### The basics:
