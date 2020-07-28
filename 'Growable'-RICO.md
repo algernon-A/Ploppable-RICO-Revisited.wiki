@@ -18,9 +18,13 @@ Of course, there are other uses for this function too, including converting smal
 ### Growable building behaviour
 Eligible buildings with Ploppable RICO Revisited settings with the 'growable' option selected will be seen and treated by the game as an ordinary growable building.  They will spawn naturally in zoning of the relevant type: from empty zones (for buildings set as level 1) and/or via upgrading of existing buildings (for buildings set as level 2 and higher).  They will also level-up and upgrade to other buildings in accordance with base-game growable behaviour (note that the 'make historical' checkbox can be used, as with any other growable building, to allow the building to continue to level up without changing into a different building in the process).
 
-These buildings will still be visible in, and placeable from, the Ploppable RICO Revisited tool panel; but note that otherwise, the normal restrictions still apply.  By default, if you place one of these buildings outside of a relevant zone, it will quickly despawn, and unless you mark the building with 'Make Historical' (or the building is already the maximum level for its category) it will be liable to upgrade itself into a different building.
+These buildings will still be visible in, and placeable from, the Ploppable RICO Revisited tool panel.  Ploppable RICO provides some additional functionality (similar to that provided by the 'Plop the Growables' mod) to help manage these buildings:
+* By default, Ploppable RICO Growables will be able to survive outside of zoned areas.
+* By default, Ploppable RICO Growables with specializations normally requiring a district setting (e.g. leisure/tourism/eco/industrial specialization) will be able to survive without that district setting.
 
-The mod '[Plop the Growables](https://steamcommunity.com/sharedfiles/filedetails/?id=924884948)' can be used in conjunction with Ploppable RICO Revisited to change the behaviour of plopped growables, including enabling them to survive outside of relevant zoning, and optionally marking all plopped growables with 'Make Historical' by default (to save you having to do so manually).
+These defaults can be changed in the mod's options panel, and also extended to ALL growable buildings (not just Ploppable RICO buildings).  Note that if you disable these options, normal growable restrictions will apply: if you place one of these buildings outside of a relevant zone, it will quickly despawn.
+
+Ploppable RICO Revisited also includes an option to mark plopped growables with 'Make Historical' by default (to save you having to do so manually).  Doing so will mean that the building will no longer change its appearance when it upgrades to the next level.
 
 ### Deactivating growables
 The reverse also applies too - if you take an existing growable building and apply Ploppable RICO Revisited settings to it, and *de-select* the 'growable' option, then that building will no longer be growable - it will no longer spawn on its own, and will only be placeable in your city via Ploppable RICO Revisited (or via the Find It mpd's Ploppable RICO integration).
