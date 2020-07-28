@@ -1,4 +1,4 @@
-Ploppable RICO Revisited currently uses [Harmony 2.0](https://github.com/pardeike/Harmony) (via boformer's [CitiesHarmony](https://github.com/boformer/CitiesHarmony)) to deploy the following patches:
+Ploppable RICO Revisited currently uses [Harmony 2.0](https://github.com/pardeike/Harmony) (via boformer's [CitiesHarmony](https://github.com/boformer/CitiesHarmony)) to deploy the following patches (note that *all* of these patches are applied whenever the mod is active):
 
 # BuildingInfo
 ### BuildingInfo.InitializePrefab
@@ -30,8 +30,51 @@ This is a **Prefix** patch with standard priority, that **may or may not preempt
 * The original method is preempted (the Prefix returns **false** with the original result set to true) if info.m_buildingAI is a Ploppable RICO AI.
 * Otherwise, the Prefix returns **true** (and excution flow continues on to the original method).
 
-It is always applied when the mod is running and ensures that Ploppable RICO buildings aren't 'trivially' destroyed or replaced (auto-demolished, auto-bulldozed, upgraded, etc.).
+This patch ensures that Ploppable RICO buildings aren't 'trivially' destroyed or replaced (auto-demolished, auto-bulldozed, upgraded, etc.).
 
+# CommercialBuildingAI
+### CommercialBuildingAI.SimulationStep
+_ushort buildingID, ref Building buildingData, ref Building.Frame frameData_
+
+This is a **Transpiler** patch that replaces the following code with a call to a custom method:
+```
+buildingData.m_flags |= Building.Flags.Demolishing;
+instance.m_currentBuildIndex++;
+```
+The custom method implements the [Growable buildings can survive without required district specializations](https://github.com/algernon-A/Ploppable-RICO-Revisited/wiki/Options-panel:-growable-options#growable-buildings-can-survive-without-required-district-specializations) functionality.
+
+# IndustrialBuildingAI
+### IndustrialBuildingAI.SimulationStep
+_ushort buildingID, ref Building buildingData, ref Building.Frame frameData_
+
+This is a **Transpiler** patch that replaces the following code with a call to a custom method:
+```
+buildingData.m_flags |= Building.Flags.Demolishing;
+instance.m_currentBuildIndex++;
+```
+The custom method implements the [Growable buildings can survive without required district specializations](https://github.com/algernon-A/Ploppable-RICO-Revisited/wiki/Options-panel:-growable-options#growable-buildings-can-survive-without-required-district-specializations) functionality.
+
+# IndustrialExtractorAI
+### IndustrialExtractorAI.SimulationStep
+_ushort buildingID, ref Building buildingData, ref Building.Frame frameData_
+
+This is a **Transpiler** patch that replaces the following code with a call to a custom method:
+```
+buildingData.m_flags |= Building.Flags.Demolishing;
+instance.m_currentBuildIndex++;
+```
+The custom method implements the [Growable buildings can survive without required district specializations](https://github.com/algernon-A/Ploppable-RICO-Revisited/wiki/Options-panel:-growable-options#growable-buildings-can-survive-without-required-district-specializations) functionality.
+
+# OfficeBuildingAI
+### OfficeBuildingAI.SimulationStep
+_ushort buildingID, ref Building buildingData, ref Building.Frame frameData_
+
+This is a **Transpiler** patch that replaces the following code with a call to a custom method:
+```
+buildingData.m_flags |= Building.Flags.Demolishing;
+instance.m_currentBuildIndex++;
+```
+The custom method implements the [Growable buildings can survive without required district specializations](https://github.com/algernon-A/Ploppable-RICO-Revisited/wiki/Options-panel:-growable-options#growable-buildings-can-survive-without-required-district-specializations) functionality.
 
 # PrivateBuildingAI
 ### PrivateBuildingAI.BuildingLoaded
@@ -41,11 +84,22 @@ This is a **Prefix** patch with standard priority, that **may or may not preempt
 * The original method is preempted (the Prefix returns **false**) if this building's prefab has an active Ploppable RICO Revisited setting, in which case the mod handles the post-loading setup for that building (in place of the original method).
 * Otherwise, the Prefix returns **true** (and excution flow continues on to the original method).
 
-It is always applied when the mod is running.
-
 This patch ensures that the building level, household counts, visit counts, and workplace counts of all existing building intances match the current RICO settings for that prefab, and all existing problem notifications are cleared.
 
 This is necessary to ensure that all buildings function correctly when RICO (and hence prefab) settings are changed after buildings have been placed (this can include service and subservice changes as well - other modders should not assume that buildings governed by this mod will always retain the same m_class).
+
+### PrivateBuildingAI.SimulationStep
+_ushort buildingID, ref Building buildingData, ref Building.Frame frameData_
+
+This is a **Transpiler** patch that replaces the following code with a call to a custom method:
+
+# ResidentialBuildingAI
+### ResidentialBuildingAI.SimulationStep
+_ushort buildingID, ref Building buildingData, ref Building.Frame frameData_
+
+This is a **Transpiler** patch that replaces calls to `CheckZoning` with calls to a custom method; the custom method implements the [Growable buildings can survive outside of the correct zone](https://github.com/algernon-A/Ploppable-RICO-Revisited/wiki/Options-panel:-growable-options#growable-buildings-can-survive-outside-of-the-correct-zone) functionality.
+
+It's done this way (changing calls with a Transpiler instead of simply using a Prefix patch on `CheckZoning` itself) for compatibility with the 81 Tiles Mod, which uses cope's detours(!) to detour Building.CheckZoning, preventing execution of direct Harmony patches.
 
 # UnlockingPanel
 ### UnlockingPanel.RefreshMonumentsPanel
