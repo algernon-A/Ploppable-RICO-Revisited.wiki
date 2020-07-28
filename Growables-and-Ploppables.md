@@ -47,7 +47,7 @@ Building Themes only works with growable buildings (naturally, as there's no nee
 ### Plop the Growables
 As of Ploppable RICO Revisited 2.3, most of Plop the Growable's functionality is now incorporated within Ploppable RICO.  Plop the Growables is no longer recommended for use with Ploppable RICO Revisited.
 
-The only function of Plop the Growables that is not included in Ploppable RICO Revisited 2.3 is Plop the Growables' 'disable automatic level-up' option.  For those players who want to have fine-grained control of building levels, [Advanced Building Level Control](url=https://steamcommunity.com/sharedfiles/filedetails/?id=2133705267) is suggested as a replacement.
+The only function of Plop the Growables that is not included in Ploppable RICO Revisited 2.3 is Plop the Growables' 'disable automatic level-up' option.  For those players who want to have fine-grained control of building levels, [Advanced Building Level Control](https://steamcommunity.com/sharedfiles/filedetails/?id=2133705267) is suggested as a replacement.
 
 It is still possible to use both Ploppable RICO Revisited and Plop the Growables together if you wish, as they aren't *technially* incompatible - you just need to make sure that their settings are compatible and that they're not going to 'fight' over the same behaviour.  If you do wish to use both mods separately, the easiest way is to disable all the relevant options in Ploppable RICO Revisisted's options panel (under the 'Growable options' and 'Complaints options' tabs), and let Plop the Growables manage those behaviours instead.
 
