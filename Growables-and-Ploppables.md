@@ -35,7 +35,9 @@ To assist with managing growable buildings (both Ploppable RICO Growables and 'n
 * For specialised buildings (e.g. leisure/tourism/eco/specialised industry), the ability to survive outside of districts with the required specialization.
 * The 'low land value' building complaint can be disabled.
 * The 'too few services' building complaint can be disabled.
-In the mod's options panel, all of the above options can be extended to include *all* growable buildings (not just Ploppable RICO ones) - or even disabled entirely (reverting to base-game behaviour for growables).  An additional option is also provided (but disabled by default):
+In the mod's options panel, all of the above options can be extended to include *all* growable buildings (not just Ploppable RICO ones) - or even disabled entirely (reverting to base-game behaviour for growables).
+
+An additional option is also provided (but disabled by default):
 * Make all plopped buildings historical - this automatically applies the 'make historical' setting for all plopped growables, to prevent them from changing appearance when they upgrade to the next level (not that this does *not* apply to buildings that grow by themselves, just to ones that are manually plopped by the player).
 
 ## Other mods
