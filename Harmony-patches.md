@@ -80,13 +80,17 @@ The custom method implements the [Growable buildings can survive without require
 ### PrivateBuildingAI.BuildingLoaded
 _ushort buildingID, ref Building data, uint version_
 
-This is a **Prefix** patch with standard priority, that **may or may not preempt** the original method (can return either **true or false** from the Prefix method).
+There are two patches applied to this method: A **Prefix** and a **Postfix**.  Both have standard priority.
+
+The **Prefix** patch **may or may not preempt** the original method (can return either **true or false** from the Prefix method).
 * The original method is preempted (the Prefix returns **false**) if this building's prefab has an active Ploppable RICO Revisited setting, in which case the mod handles the post-loading setup for that building (in place of the original method).
 * Otherwise, the Prefix returns **true** (and excution flow continues on to the original method).
 
 This patch ensures that the building level, household counts, visit counts, and workplace counts of all existing building intances match the current RICO settings for that prefab, and all existing problem notifications are cleared.
 
 This is necessary to ensure that all buildings function correctly when RICO (and hence prefab) settings are changed after buildings have been placed (this can include service and subservice changes as well - other modders should not assume that buildings governed by this mod will always retain the same m_class).
+
+The **Postfix** patch checks to make sure that at least one CitizenUnit has been assigned to a residential building.  If the building doesn't have any CitizenUnits, it will make a second attempt at allocation by manually calling the Prefix directly.  This is an attempt to address a (non-reproduceable, so far) issue where some users were reporting that some buildings were being loaded without any CitizenUnits.
 
 ### PrivateBuildingAI.SimulationStep
 _ushort buildingID, ref Building buildingData, ref Building.Frame frameData_
