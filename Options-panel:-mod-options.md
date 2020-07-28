@@ -7,10 +7,12 @@ Language changes will take place immediately, except for the options panel itsel
 
 ### Loading options
 **Force reset of existing building stats on game load**
+
 Enabling this option means that when a save game is loaded, all *existing* buildings with RICO settings will have their stats (building level and number of households) updated to the current RICO settings.  Disabling this option means that buildings will retain whatever settings they had when the game was saved, regardless of any subsequent changes to RICO settings.
 
 ### Logging options
 **Force reset of existing building stats on game load**
+
 Enabling this adds additional information to the game's [output log](https://steamcommunity.com/sharedfiles/filedetails/?id=463645931) which can be helpful to help diagnose and solve problems.  This extra logging does require extra writes to file, which can slow down game loading slightly (especially if you're not using an SSD).
 
 ### Thumbnail options
