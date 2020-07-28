@@ -1,6 +1,7 @@
 This is a quick summary of the key differences of Ploppable RICO Revisited vs the original Ploppable RICO:
 * A completely overhauled implementation mechanism using Harmony patches which fixes a number of problems caused by the original mod's implementation mechanism.
 * Full support for editing Growable buildings.
+* Incorporation of 'Plop the Growables'-style functionality to support management of growable buildings (both RICO and non-RICO).
 * Optional live application of changes in-game (without requiring a restart).
 * Support for Green Cities and later DLC building specialisations, including self-sufficient buildings (residential), organic and local produce (commercial), and IT cluster (offices).
 * Multiple bugfixes, including no more NullReferenceExceptions caused by bad assets or by not owning required DLC.
