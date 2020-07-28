@@ -28,6 +28,16 @@ This means that Ploppable RICO Revisited can be used to modify some or all of yo
 
 From version 2.1 of Ploppable RICO Revisited, when you create new RICO settings for an existing growable building, the 'growable' option will be pre-set for you.
 
+### Growable building control
+To assist with managing growable buildings (both Ploppable RICO Growables and 'normal' Growables), Ploppable RICO Revised includes additional configurable functionality.  The following options are enabled by default for Ploppable RICO buildings:
+* The ability to plop growables instantly (without having to wait for the building to be 'constructed').
+* The ability to survive outside of building zones (or in zones of the incorrect type).
+* For specialised buildings (e.g. leisure/tourism/eco/specialised industry), the ability to survive outside of districts with the required specialization.
+* The 'low land value' building complaint can be disabled.
+* The 'too few services' building complaint can be disabled.
+In the mod's options panel, all of the above options can be extended to include *all* growable buildings (not just Ploppable RICO ones) - or even disabled entirely (reverting to base-game behaviour for growables).  An additional option is also provided (but disabled by default):
+* Make all plopped buildings historical - this automatically applies the 'make historical' setting for all plopped growables, to prevent them from changing appearance when they upgrade to the next level (not that this does *not* apply to buildings that grow by themselves, just to ones that are manually plopped by the player).
+
 ## Other mods
 ### Building Themes
 The Building Themes mod provides a mechanism to help further manage which specific growable buildings grow where, by allowing you to designate which collections ('Themes') of buildings can grow in which districts.
@@ -35,9 +45,9 @@ The Building Themes mod provides a mechanism to help further manage which specif
 Building Themes only works with growable buildings (naturally, as there's no need for such a control mechanism for buildings that are manually placed by the player).  If you have a growable building in a theme, and then convert that growable to a Ploppable RICO building (and don't select the 'growable' checkbox in that building's Ploppable RICO settings), then it will no longer be recognised by Building Themes as a growable building (this is correct behaviour, as the building is no longer growable, and hence can no longer be managed by Building Themes).
 
 ### Plop the Growables
-**As of Ploppable RICO Revisited 2.3, Plop the Growables functionality is now incorporated within Ploppable RICO.  Plop the Growables is no longer recommended for use with Ploppable RICO Revisited.**
+As of Ploppable RICO Revisited 2.3, most of Plop the Growable's functionality is now incorporated within Ploppable RICO.  Plop the Growables is no longer recommended for use with Ploppable RICO Revisited.
 
-The game's implementation of zoning has many limitations, and many people prefer to be able to manually place growable buildings.  The 'Plop the Growables' mod addresses this by adding the ability to manually place individual growable buildings and lets them 'survive' outside of zoned areas.
+The only function of Plop the Growables that is not included in Ploppable RICO Revisited 2.3 is Plop the Growables' 'disable automatic level-up' option.  For those players who want to have fine-grained control of building levels, (Advanced Building Level Control)[url=https://steamcommunity.com/sharedfiles/filedetails/?id=2133705267] is suggested as a replacement.
 
-Note that this does NOT change the underlying nature of the building; growables placed this way will still be 'growable' buildings according to the game's code and will function accordingly.  The normal limitations on which buildings can be growable (e.g. 4x4 maximum size) still apply, and the normal stats of the buildings remain unchanged from their defaults.
+It is still possible to use both Ploppable RICO Revisited and Plop the Growables together if you wish, as they aren't *technially* incompatible - you just need to make sure that their settings are compatible and that they're not going to 'fight' over the same behaviour.  If you do wish to use both mods separately, the easiest way is to disable all the relevant options in Ploppable RICO Revisisted's options panel (under the 'Growable options' and 'Complaints options' tabs), and let Plop the Growables manage those behaviours instead.
 
