@@ -35,6 +35,7 @@ The Building Themes mod provides a mechanism to help further manage which specif
 Building Themes only works with growable buildings (naturally, as there's no need for such a control mechanism for buildings that are manually placed by the player).  If you have a growable building in a theme, and then convert that growable to a Ploppable RICO building (and don't select the 'growable' checkbox in that building's Ploppable RICO settings), then it will no longer be recognised by Building Themes as a growable building (this is correct behaviour, as the building is no longer growable, and hence can no longer be managed by Building Themes).
 
 ### Plop the Growables
+**As of Ploppable RICO Revisited 2.3, Plop the Growables functionality is now incorporated within Ploppable RICO.  Plop the Growables is no longer recommended for use with Ploppable RICO Revisited**
 The game's implementation of zoning has many limitations, and many people prefer to be able to manually place growable buildings.  The 'Plop the Growables' mod addresses this by adding the ability to manually place individual growable buildings and lets them 'survive' outside of zoned areas.
 
 Note that this does NOT change the underlying nature of the building; growables placed this way will still be 'growable' buildings according to the game's code and will function accordingly.  The normal limitations on which buildings can be growable (e.g. 4x4 maximum size) still apply, and the normal stats of the buildings remain unchanged from their defaults.
