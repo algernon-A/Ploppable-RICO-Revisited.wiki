@@ -3,7 +3,7 @@ This is a description of the functionality provided under the 'complaint options
 ### Ignore 'low land value' complaint
 Normally, when commercial and residential buildings find themselves in a place that has a land value that they deem too low for their liking (the required land value increases as the building's level increases), they will complain about 'low land value'.  If this complaint isn't addressed, they will eventually abandon.
 
-This option **disables **this complaint (*not* just hiding the icon, but disabling the complaint itself), ensuring that relevant commercial and residential buildings will be able to survive and function anywhere regardless of land value.
+This option **disables** this complaint (*not* just hiding the icon, but disabling the complaint itself), ensuring that relevant commercial and residential buildings will be able to survive and function anywhere regardless of land value.
 * RICO ploppable buildings (**enabled** by default): includes all Ploppable RICO Buildings *without* the 'growable' option set.
 * All RICO buildings (**enabled** by default): includes all Ploppable RICO Buildings (both with and without the 'growable' option set - if this is selected, then the above setting is also implicitly selected).
 * Non-RICO growable buildings (**disabled** by default): applies to all growable buildings that AREN'T Ploppable RICO buildings.
