@@ -1,4 +1,4 @@
-The mod's options panel is accessible through the game's options menu and includes the following sections (each accesible through the relevant tab at the top of the options panel):
+The mod's options panel is accessible through the game's options menu and includes the following sections (each accessible through the relevant tab at the top of the options panel):
 
 ### [Growable options](https://github.com/algernon-A/Ploppable-RICO-Revisited/wiki/Options-panel:-growable-options)
 Options relating to growable building behaviour, including instant plopping of growables, enabling/disabling zoning and specialisation checks, and enabling the 'make historical' option for plopped buildings.
