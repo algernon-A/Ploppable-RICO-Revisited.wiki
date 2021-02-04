@@ -13,6 +13,8 @@ The simple rule is **ENSURE THAT BOTH MODS ARE NOT SET TO DO THE SAME THING AT T
 
 For example, if you have enabled Ploppable RICO Revisited's option to make plopped growables survive outside of their correct zones, then the equivalent function in Plop the Growables should be **DISABLED**, and vice-versa.
 
+The easiest way is to disable all the relevant options in one mod's options panel (for Ploppable RICO Revisisted, under the 'Growable options' and 'Complaints options' tabs), and let the other mod manage those behaviours instead.
+
 ### A note on implementation differences
 Although the outcome to the player is the same, it should be noted that Ploppable RICO Revisited's behind-the-scenes implementation of Plop the Growable's functionality is, codewise, quite different.  This is partially because of additional functionality available to Ploppable RICO Revisited through the Harmony 2 modding library which was not available when Plop the Growables was released, and partially due to the experience gained by the broader Cities: Skylines modding community after the original release of Plop the Growables.  The combination of these two factors means that Ploppable RICO Revisited is able to use simpler and more robust methods to achieve the same functionality.
 
