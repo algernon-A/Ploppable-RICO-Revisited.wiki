@@ -47,6 +47,8 @@ The Building Themes mod provides a mechanism to help further manage which specif
 Building Themes only works with growable buildings (naturally, as there's no need for such a control mechanism for buildings that are manually placed by the player).  If you have a growable building in a theme, and then convert that growable to a Ploppable RICO building (and don't select the 'growable' checkbox in that building's Ploppable RICO settings), then it will no longer be recognised by Building Themes as a growable building (this is correct behaviour, as the building is no longer growable, and hence can no longer be managed by Building Themes).
 
 ### Plop the Growables
+Plop the Growables was mod for Cities: Skylines originally released in 2017 by TPB.  TPB has since retired from Cities: Skylines modding, and Plop the Growables is no longer being maintained.
+
 As of Ploppable RICO Revisited 2.3, most of Plop the Growable's functionality is now incorporated within Ploppable RICO.  Plop the Growables is no longer recommended for use with Ploppable RICO Revisited.
 
 The only function of Plop the Growables that is not included in Ploppable RICO Revisited 2.3 is Plop the Growables' 'disable automatic level-up' option.  For those players who want to have fine-grained control of building levels, [Advanced Building Level Control](https://steamcommunity.com/sharedfiles/filedetails/?id=2133705267) is suggested as a replacement.
