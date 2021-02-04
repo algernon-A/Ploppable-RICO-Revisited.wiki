@@ -3,13 +3,13 @@ This is the home page for the Ploppable RICO Revisited documentation wiki.
 Ploppable RICO Revisited is a mod for Cities: Skylines, and is published on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2016920607).
 
 ### User info
-* An [overview of what the mod does](https://github.com/algernon-A/Ploppable-RICO-Revisited/wiki/What-Ploppable-RICO-Revisited-does).
-* A [description of the mod's options panel and the options available](https://github.com/algernon-A/Ploppable-RICO-Revisited/wiki/Options-panel).
-* A list of [highlighted improvements and extensions](https://github.com/algernon-A/Ploppable-RICO-Revisited/wiki/Ploppable-RICO-Revisited-improvements) compared to the original Ploppable RICO.
-* [Growable and Plopabble building types](https://github.com/algernon-A/Ploppable-RICO-Revisited/wiki/Growables-and-Ploppables): what they are, and how mods (including this one) interact with that.
+* An [overview of what the mod does](What-Ploppable-RICO-Revisited-does).
+* A [description of the mod's options panel and the options available](Ploppable-RICO-Revisited/wiki/Options-panel).
+* A list of [highlighted improvements and extensions](Ploppable-RICO-Revisited-improvements) compared to the original Ploppable RICO.
+* [Growable and Plopabble building types](Growables-and-Ploppables): what they are, and how mods (including this one) interact with that.
 * [Important notes on using Ploppable RICO Revisited together with Plop the Growables](Ploppable-RICO-and-Plop-the-Growables).
 * A video [Beginner's Guide](https://www.youtube.com/watch?v=42wcR4FBEVQ) for the original mod by BonBonB - although this covers the original mod and not this update, it's still relevant.
-* A guide to using Ploppable RICO Revisited's [growable option](https://github.com/algernon-A/Ploppable-RICO-Revisited/wiki/'Growable'-RICO).
+* A guide to using Ploppable RICO Revisited's [growable option]('Growable'-RICO).
 
 ### Asset creator info
 * [This guide](https://steamcommunity.com/sharedfiles/filedetails/?id=628080291) for the original mod is still valid for this update.
