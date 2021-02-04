@@ -8,6 +8,7 @@ Ploppable RICO Revisited is a mod for Cities: Skylines, and is published on the 
 * [Growable and Ploppable building types](Growables-and-Ploppables): what they are, and how mods (including this one) interact with that.
 * A guide to using Ploppable RICO Revisited's [growable option]('Growable'-RICO).
 * [Important notes on using Ploppable RICO Revisited together with Plop the Growables](Ploppable-RICO-and-Plop-the-Growables).
+* A list of [mods that conflict with Ploppable RICO Revisited](Mods-that-conflict-with-Ploppable-RICO-Revisited)
 * A list of [highlighted improvements and extensions](Ploppable-RICO-Revisited-improvements) compared to the original Ploppable RICO.
 * A video [Beginner's Guide](https://www.youtube.com/watch?v=42wcR4FBEVQ) for the original mod by BonBonB - although this covers the original mod and not this update, it's still relevant.
 
