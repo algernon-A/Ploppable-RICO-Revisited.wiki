@@ -3,7 +3,7 @@ Cities: Skylines has two basic building types: Growables and Ploppables.
 ### Growables
 **Growable** buildings are those that spawn (and upgrade) automatically, without direct player intervention.  These are the Residential, Industrial, Commercial and Office buildings that grow on the zones that you place in the game.  Note that you don't place these buildings individually; you tell them in which areas they can grow (by designating zoning), and then they grow by themselves.  They can also upgrade to higher-level buildings of the same type (the 'make historical' option will prevent them from upgrading *visually*, but they will still 'invisibly' upgrade).
 
-Growable buildings are limited by the game to a maximum of 4x4 tiles in size.
+Growable buildings are limited by the game to a maximum of 4x4 tiles in size.  Unlike Ploppable buildings, they also can't include any network assets (such as paths, roads, or tracks).
 
 ### Ploppables
 **Ploppable** buildings are those that you, as a player, place individually.  All your service buildings fall into this category.  Eduction, parks, healthcare, police, firefighting, water and sewerage buildings, waste management, transportation, and so on and so on....  unlike growables, these buildings cannot spawn by themselves, and they never upgrade.
