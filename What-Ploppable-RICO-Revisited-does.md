@@ -16,3 +16,5 @@ Using Find It 2, players are able to select and manually place growable building
 
 # Other abilities
 To support the above functions, Ploppable RICO Revisited includes a number of other abilities as well.  For example, complaints regarding low land value and/or too few services can be disabled - particularly useful when you want to place a premium building in a location that doesn't meet the game's criteria, or when you want to slowly develop a new area (such as an office park) before placing services.
+
+Other functionality includes the ability to automatically apply the 'make historical' option to plopped buildings, and/or to stop plopped buildings from levelling-up (in conjunction with the [Advanced Building Level Control](https://steamcommunity.com/sharedfiles/filedetails/?id=2133705267) mod).
