@@ -10,7 +10,7 @@ Ploppable RICO is told what to do with which buildings by a settings file. If yo
 If you want to change the creator's settings for a building, or even create your own settings for buildings that don't have any, then you can do so in the settings editor.
 
 # Placing growable buildings with Find It 2
-Ploppable RICO Revisited's secondary funtion is to enable the manual placement ('plopping') of growable buildings (buildings that normally only grow by themselves in designated zones), in conjunction with the [Find It 2](https://steamcommunity.com/sharedfiles/filedetails/?id=2133885971&searchtext=find+it+2) mod.
+Ploppable RICO Revisited's secondary function is to enable the manual placement ('plopping') of growable buildings (buildings that normally only grow by themselves in designated zones), in conjunction with the [Find It 2](https://steamcommunity.com/sharedfiles/filedetails/?id=2133885971&searchtext=find+it+2) mod.
 
 Using Find It 2, players are able to select and manually place growable buildings.  However, if these buildings aren't placed in a zoned area (with, for specialized buildings, appropriate district policies in effect) they will quickly despawn (disappear).  Ploppable RICO 2 enables these buildings to be placed anywhere, without regards for zoning and district specializations, while still continuing to function as normal.  A key use of this function is enabling you to rotate growable buildings away from the zoning grid, such as when placing buildings between roads at odd angles.
 
