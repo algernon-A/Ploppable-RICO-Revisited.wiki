@@ -3,6 +3,7 @@ This is a quick summary of the key differences of Ploppable RICO Revisited vs th
 * Full support for editing Growable buildings.
 * Incorporation of configurable 'Plop the Growables'-style functionality to support management of growable buildings (both RICO and non-RICO), including the ability to suppress 'low land value' and 'not enough services' complaints.
 * Communication with the [Advanced Building Level Control](https://steamcommunity.com/sharedfiles/filedetails/?id=2133705267) mod to optionally control the levels of plopped buildings.
+* Ability to override the preset costs of buildings with Ploppable RICO settings to consistent formula-based calculated costs.
 * Optional live application of changes in-game (without requiring a restart).
 * Support for Green Cities and later DLC building specialisations, including self-sufficient buildings (residential), organic and local produce (commercial), and IT cluster (offices).
 * Multiple bugfixes, including no more NullReferenceExceptions caused by bad assets or by not owning required DLC.
