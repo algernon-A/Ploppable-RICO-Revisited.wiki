@@ -1,5 +1,7 @@
 This is a description of the functionality provided under the 'mod options' tab of the mod's options panel, selectable through the in-game options menu.
 
+![Mod options panel screenshot](images/ModOptions.png)
+
 ### Set language
 Set's the mods language.  This can set to 'Use system settings', in which case the translation (if any) that corresponds to the game's language settings will be used; selecting a language manually will always use that language (and game settings will be ignored).
 
