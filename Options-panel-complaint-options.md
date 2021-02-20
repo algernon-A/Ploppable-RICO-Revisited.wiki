@@ -1,5 +1,7 @@
 This is a description of the functionality provided under the 'complaint options' tab of the mod's options panel, selectable through the in-game options menu.
 
+![Complaint options panel screenshot](images/ComplaintOptions.png)
+
 ### Ignore 'low land value' complaint
 Normally, when commercial and residential buildings find themselves in a place that has a land value that they deem too low for their liking (the required land value increases as the building's level increases), they will complain about 'low land value'.  If this complaint isn't addressed, they will eventually abandon.
 
