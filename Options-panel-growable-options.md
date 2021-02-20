@@ -1,5 +1,7 @@
 This is a description of the functionality provided by the 'Growable options' tab of the mod's options panel, selectable through the in-game options menu.
 
+![Growable options panel screenshot](images/GrowableOptions.png)
+
 ### Instantly plop growable buildings (no construction)
 With this option selected, when the player manually places ('plops') a relevant growable building (either from the Ploppable RICO panel or by using another mod such as Find It), that building will be immediately placed fully-formed in its final state, without having to go through the 'construction' animation.
 * All RICO buildings (**enabled** by default): includes all Ploppable RICO Buildings with the 'growable' option set (note that Ploppable RICO buildings *without* the growable option will always be immediately plopped and won't go through a construction phase).
