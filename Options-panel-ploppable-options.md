@@ -1,5 +1,7 @@
 This is a description of the functionality provided by the 'Ploppable options' tab of the mod's options panel, selectable through the in-game options menu.
 
+![Ploppable options panel screenshot](images/PloppableOptions.png)
+
 ### Ask before bulldozing plopped RICO buildings
 With this option selected, when the player attempts to manually bulldoze (demolish) a plopped RICO building, the game will ask the player for confirmation before demolishing the building.
 
