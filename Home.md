@@ -22,6 +22,3 @@ Ploppable RICO Revisited is a mod for Cities: Skylines, and is published on the 
 
 ### Mod background
 Ploppable RICO Revisited is a continuation of AJ3D's Ploppable RICO mod.  Other contributors to the original mod inclue BloodyPenguin, boformer and Tailgunner, and significant UI work by SamSamTS (via the Building Themes mod) was also included.  While much of the original code has been replaced in this version, much still remains, and even what is new is built upon the work of all those who contributed to the original mod.  Thank you all!
-
-### This wiki
-This wiki is currently under initial development.
