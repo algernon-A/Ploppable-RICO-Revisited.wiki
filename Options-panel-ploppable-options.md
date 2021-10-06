@@ -12,7 +12,7 @@ When this option is **deselected**, RICO ploppable buildings will be automatical
 
 Note that the use of Anarchy mods is not affected by this; enabling Anarchy will enable roads/buildings/etc. to overlap without auto-demolition (as per normal Anarchy functionality), regardless of this setting.
 
-## Cost options (version 2.4)
+## Cost options
 ### Override building cost
 This enables you to override the placement cost for the building with a calculated amount based on the number and level of households or jobs supported by that building.
 * **Cost per household** A simple base cost of this amount per household supported by the building
@@ -21,3 +21,7 @@ This enables you to override the placement cost for the building with a calculat
 * **Cost per educated job** Each educated worker position supported by this building will add this much to the building's cost.
 * **Cost per well-educated job** Each well-educatedworker position supported by this building will add this much to the building's cost.
 * **Cost per highly educated job** Each highly educated worker position supported by this building will add this much to the building's cost.
+
+## Disasters
+### Ploppable RICO buildings aren't affected by disasters (prevents bugs)
+Due to some fundamental game design decisions, natural disasters (from the Natural Disasters DLC) don't work well with Ploppable RICO buildings; these buildings aren't able to be rebuilt after disasters, and will also cause rescue teams to get stuck (which can be game-breaking).  To avoid these issues, Ploppable RICO Revisited prevents Ploppable RICO buildings from being collapsed by natural disasters, but you can change this by toggling this option.  **NOTE**: if you allow Ploppable RICO buildings to be collapsed by natural disasters, then you will need to manually demolish and rebuild them afterwards, and be aware that (until you do so) your rescue teams might get 'stuck' in the wreckage (and won't be able to move on to other buildings).
