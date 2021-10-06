@@ -27,7 +27,7 @@ This is a **Postfix** patch with standard priority.  This patch implements the [
 _BuildingInfo info, ref Building building_
 
 This is a **Prefix** patch with standard priority, that **may or may not preempt** the original method (can return either **true or false** from the Prefix method).
-* The original method is preempted (the Prefix returns **false** with the original result set to true) if info.m_buildingAI is a Ploppable RICO AI.
+* The original method is preempted (the Prefix returns **false** with the original result set to **true**) if info.m_buildingAI is a Ploppable RICO AI.
 * Otherwise, the Prefix returns **true** (and excution flow continues on to the original method).
 
 This patch ensures that Ploppable RICO buildings aren't 'trivially' destroyed or replaced (auto-demolished, auto-bulldozed, upgraded, etc.).
@@ -48,7 +48,7 @@ The custom method implements the [Growable buildings can survive without require
 _ushort buildingID, ref Building data, InstanceManager.Group group, bool testOnly, bool demolish, int burnAmount_
 
 This is a **Prefix** patch with standard priority, that **may or may not preempt** the original method (can return either **true or false** from the Prefix method).
-* The original method is preempted (the Prefix returns **false** with the original result set to true) if info.m_buildingAI is a Ploppable RICO AI and the mod is set to prevent Ploppable RICO buildings from collapsing.
+* The original method is preempted (the Prefix returns **false** with the original result set to **false**) if info.m_buildingAI is a Ploppable RICO AI and the mod is set to prevent Ploppable RICO buildings from collapsing.
 * Otherwise, the Prefix returns **true** (and excution flow continues on to the original method).
 
 This patch ensures that Ploppable RICO buildings aren't collapsed by disasters (unless the player has changed that option).
