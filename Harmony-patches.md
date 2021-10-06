@@ -43,6 +43,16 @@ instance.m_currentBuildIndex++;
 ```
 The custom method implements the [Growable buildings can survive without required district specializations](https://github.com/algernon-A/Ploppable-RICO-Revisited/wiki/Options-panel:-growable-options#growable-buildings-can-survive-without-required-district-specializations) functionality.
 
+# CommonBuildingAI
+### CommonBuildingAI.CollapseBuilding
+_ushort buildingID, ref Building data, InstanceManager.Group group, bool testOnly, bool demolish, int burnAmount_
+
+This is a **Prefix** patch with standard priority, that **may or may not preempt** the original method (can return either **true or false** from the Prefix method).
+* The original method is preempted (the Prefix returns **false** with the original result set to true) if info.m_buildingAI is a Ploppable RICO AI and the mod is set to prevent Ploppable RICO buildings from collapsing.
+* Otherwise, the Prefix returns **true** (and excution flow continues on to the original method).
+
+This patch ensures that Ploppable RICO buildings aren't collapsed by disasters (unless the player has changed that option).
+
 # IndustrialBuildingAI
 ### IndustrialBuildingAI.SimulationStep
 _ushort buildingID, ref Building buildingData, ref Building.Frame frameData_
