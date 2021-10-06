@@ -1,4 +1,4 @@
-This is a description of the functionality provided by the 'Ploppable options' tab of the mod's options panel, selectable through the in-game options menu.
+This is a description of the functionality provided by the 'Ploppable options' tab of the mod's options panel, selectable through the in-game options menu; these options apply to [Ploppable RICO ploppable buildings](Growables-and-Ploppables).
 
 ![Ploppable options panel screenshot](images/PloppableOptions.png)
 
