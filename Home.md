@@ -11,7 +11,7 @@ Ploppable RICO Revisited is a mod for Cities: Skylines, and is published on the 
 * A list of [mods that conflict with Ploppable RICO Revisited](Mods-that-conflict-with-Ploppable-RICO-Revisited).
 * A list of [highlighted improvements and extensions](Ploppable-RICO-Revisited-improvements) compared to the original Ploppable RICO.
 * A video [Beginner's Guide](https://www.youtube.com/watch?v=42wcR4FBEVQ) for the original mod by BonBonB - although this covers the original mod and not this update, it's still relevant.
-* Some [Frequently asked questions](Frequently-Asked-Questions).
+* Some [**Frequently asked questions**](Frequently-Asked-Questions).
 
 ### Asset creator info
 * [This guide](https://steamcommunity.com/sharedfiles/filedetails/?id=628080291) for the original mod is still valid for this update.
