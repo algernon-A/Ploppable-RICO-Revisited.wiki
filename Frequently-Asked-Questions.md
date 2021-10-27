@@ -19,14 +19,14 @@ There are a large number of commercial shopfronts available on the Steam Worksho
 
 There are also 'modular' building collections (e.g. Smilie's Mixed Use sets) where you have entire buildings designed to be placed _above_ other buildings with matching footprints, so you can have e.g. a commercial building for lower floors and a residential building for upper floors - the end result is two buildings that look and function as though they are one single mixed-use building.
 
-### Help! My buildings keep disappearing after I place them!
+### Why do my buildings keep disappearing after I place them?
 Firstly, make sure that you're not using Plop the Growables as well as this mod.
 Then, make sure that you **either**:
 1. Only plop the buildings in a zoned area with the relevant zone type for that building (including with any applicable district specializations), **OR**
 2. Have selected the 'Growable buildings can survive outside of the correct zone' options in the [Growable options](Options-panel-growable-options) panel.
 
-### I can't make buildings larger than 4x4 growable!
-Correct, you can't.  This is a game limitation, and not a Ploppable RICO issue.  See the pages on [growables and ploppables](Growables-and-Ploppables) and ['growable RICO']('Growable'-RICO) for more information.
+### Why can't I make buildings larger than 4x4 growable?
+This is a game limitation, and not a Ploppable RICO issue.  See the pages on [growables and ploppables](Growables-and-Ploppables) and ['growable RICO']('Growable'-RICO) for more information.
 
 ### How do I make my RICO buildings visible in Building Themes?
 Make sure that you have the ['Growable']('Growable'-RICO) option selected in that building's RICO settings (you'll need to restart your game after selecting this option, otherwise Building Themes won't recognise the building).  The building will then be selectable in Building Themes just like any other growable building.
