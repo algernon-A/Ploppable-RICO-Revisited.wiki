@@ -24,3 +24,6 @@ Firstly, make sure that you're not using Plop the Growables as well as this mod.
 Then, make sure that you **either**:
 1. Only plop the buildings in a zoned area with the relevant zone type for that building (including with any applicable district specializations), **OR**
 2. Have selected the 'Growable buildings can survive outside of the correct zone' options in the [Growable options](Options-panel-growable-options) panel.
+
+### I can't make buildings larger than 4x4 growable!
+Correct, you can't.  This is a game limitation, and not a Ploppable RICO issue.  See the page on [growables and ploppables](Growables-and-Ploppables) for more information.
