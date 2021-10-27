@@ -8,6 +8,17 @@ This occurs when a local RICO setting has been added to that building.  To fix t
 ### Can a building be both a Ploppable RICO building AND a service (e.g. electricity/water/hospital) building?
 No.  A fundamental limitation of the game is that each building can only be of one type.  If you convert a service building to a Ploppable RICO building then it will only work as the new building type that you've selected for it, and will *NOT* retain any of its old special functions.
 
+You might be able to work around this using mods such as Move It to 'hide' one building inside another to give the illusion of a single multi-purpose building (e.g. hide a small office building inside a power plant, or a park inside a RICO office tower).
+
+### Can a building be mixed-use (e.g. commercial and residential in the same building)?
+No.  A fundamental limitation of the game is that each building can only be of one type.
+
+However, you can work around this by using mods such as Move It to place one building inside another to give the illusion of a single multi-function building (e.g. hide a small commercial building inside a residential building).
+
+There are a large number of commercial shopfronts available on the Steam Workshop for precisely this purpose (ground-floor commercial buildings to be placed 'inside' residential/office buildings to replicate mixed-use buildings)
+
+There are also 'modular' building collections (e.g. Smilie's Mixed Use sets) where you have entire buildings designed to be placed _above_ other buildings with matching footprints, so you can have e.g. a commercial building for lower floors and a residential building for upper floors - the end result is two buildings that look and function as though they are one single mixed-use building.
+
 ### Help! My buildings keep disappearing after I place them!
 Firstly, make sure that you're not using Plop the Growables as well as this mod.
 Then, make sure that you **either**:
