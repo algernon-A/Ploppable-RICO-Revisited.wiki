@@ -27,3 +27,8 @@ Then, make sure that you **either**:
 
 ### I can't make buildings larger than 4x4 growable!
 Correct, you can't.  This is a game limitation, and not a Ploppable RICO issue.  See the page on [growables and ploppables](Growables-and-Ploppables) for more information.
+
+### How do I make my RICO buildings visible in Building Themes?
+Make sure that you have the ['Growable']('Growable'-RICO) option selected in that building's RICO settings (you'll need to restart your game after selecting this option, otherwise Building Themes won't recognise the building).  The building will then be selectable in Building Themes just like any other growable building.
+
+Of course, you can't make buildings larger than 4x4 visibile in Building Themes, as such buildings exceed the game's maximum size for growable buildings (this is a game limitation and nothing to do with either Ploppable RICO or Building Themes).
