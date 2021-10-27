@@ -2,8 +2,11 @@ This is the home page for the Ploppable RICO Revisited documentation wiki.
 
 Ploppable RICO Revisited is a mod for Cities: Skylines, and is published on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2016920607).
 
-### User info
+### Video guides
 * [A nice video introduction to the basics](https://www.youtube.com/watch?v=xK7dNoTX75g) by YUMBLtv.
+* A video [Beginner's Guide](https://www.youtube.com/watch?v=42wcR4FBEVQ) for the original mod by BonBonB - although this covers the original mod and not this update, it's still relevant.
+
+### User info
 * An [overview of what the mod does](What-Ploppable-RICO-Revisited-does).
 * A [description of the mod's options panel and the options available](Options-panel).
 * [Growable and Ploppable building types](Growables-and-Ploppables): what they are, and how mods (including this one) interact with that.
@@ -11,7 +14,6 @@ Ploppable RICO Revisited is a mod for Cities: Skylines, and is published on the 
 * [Important notes on using Ploppable RICO Revisited together with Plop the Growables](Ploppable-RICO-and-Plop-the-Growables).
 * A list of [mods that conflict with Ploppable RICO Revisited](Mods-that-conflict-with-Ploppable-RICO-Revisited).
 * A list of [highlighted improvements and extensions](Ploppable-RICO-Revisited-improvements) compared to the original Ploppable RICO.
-* A video [Beginner's Guide](https://www.youtube.com/watch?v=42wcR4FBEVQ) for the original mod by BonBonB - although this covers the original mod and not this update, it's still relevant.
 * Some [**Frequently asked questions**](Frequently-Asked-Questions).
 
 ### Asset creator info
