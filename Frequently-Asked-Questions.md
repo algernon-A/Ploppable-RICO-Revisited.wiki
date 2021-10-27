@@ -1,4 +1,4 @@
-### Help!  My service building (police/fire/harbor/school/power plant/garbage depot/whatever) is no longer working and thinks that it's a RICO building!
+### Why does my service building (police/fire/harbor/school/power plant/garbage depot/whatever) no longer work and instead thinks that it's a Residential/Industrial/Commercial/Office building?
 This occurs when a local RICO setting has been added to that building.  To fix this:
 1. Open the Ploppable RICO Revisited settings panel.
 1. Find the building in the list (if you opened the settings panel via the Ploppable RICO button on the building's info panel then it should already be selected for you.
