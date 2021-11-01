@@ -1,7 +1,13 @@
+* [Why does my service building (police/fire/harbor/school/power plant/garbage depot/whatever) no longer work and instead thinks that it's a Residential/Industrial/Commercial/Office building?](#why-does-my-service-building-policefireharborschoolpower-plantgarbage-depotwhatever-no-longer-work-and-instead-thinks-that-its-a-residentialindustrialcommercialoffice-building)
+* [Can a building be both a Ploppable RICO building AND a service (e.g. electricity/water/hospital) building?](#can-a-building-be-both-a-ploppable-rico-building-and-a-service-eg-electricitywaterhospital-building)
+* [Can a building be mixed-use (e.g. commercial and residential in the same building)?](#can-a-building-be-mixed-use-eg-commercial-and-residential-in-the-same-building)
+* [Why am I seeing buildings with 0/0 households or workplaces?](#why-am-i-seeing-buildings-with-00-households-or-workplaces)
+* [Why do my buildings keep disappearing after I place them?](#why-do-my-buildings-keep-disappearing-after-i-place-them)
+* [Why can't I make buildings larger than 4x4 growable?](#why-cant-i-make-buildings-larger-than-4x4-growable)
+* [How do I make my RICO buildings visible in Building Themes?](#how-do-i-make-my-rico-buildings-visible-in-building-themes)
 
 
-
-### [Why does my service building (police/fire/harbor/school/power plant/garbage depot/whatever) no longer work and instead thinks that it's a Residential/Industrial/Commercial/Office building?](#why-does-my-service-building-policefireharborschoolpower-plantgarbage-depotwhatever-no-longer-work-and-instead-thinks-that-its-a-residentialindustrialcommercialoffice-building)
+### Why does my service building (police/fire/harbor/school/power plant/garbage depot/whatever) no longer work and instead thinks that it's a Residential/Industrial/Commercial/Office building?
 This occurs when a local RICO setting has been added to that building.  To fix this:
 1. Open the Ploppable RICO Revisited settings panel.
 1. Find the building in the list (if you opened the settings panel via the Ploppable RICO button on the building's info panel then it should already be selected for you.
