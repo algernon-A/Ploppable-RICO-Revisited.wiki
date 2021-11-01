@@ -19,6 +19,16 @@ There are a large number of commercial shopfronts available on the Steam Worksho
 
 There are also 'modular' building collections (e.g. Smilie's Mixed Use sets) where you have entire buildings designed to be placed _above_ other buildings with matching footprints, so you can have e.g. a commercial building for lower floors and a residential building for upper floors - the end result is two buildings that look and function as though they are one single mixed-use building.
 
+### Why am I seeing buildings with 0/0 households or workplaces?
+Because you've reached the game's `CitizenUnit` limit.  Not that this is not the same as citizens (population)'  `CitizenUnits` are an internal game data structure that's used to help manage citizens, and are used in buildings, vehicles, and other places in the game where the game needs to manage people (not just citizens, but also visitors such as tourists and 'temporary' cims such as emergency services workers).
+
+The game has a maximum of 524,287 `CitizenUnits` to spread across all use cases.  When all of these are in use, the game can't allocate any more; when new buildings are created, there aren't any `CitizenUnits` available to put households or workplaces into those buildings, and you get 
+"0/0" households/workplaces for those buildings (there will be other effects as well that are less visible, such as public transport vehicles unable to carry any passengers, etc.)
+
+The `CitizenUnit` limit is a fundamental game limit, much like the game's hard limits on buildings, vehicles, citizen instances (the people you see moving around outside of buildings), networks (nodes, segments and lanes), etc.  Unfortunately, unlike most of the other limits, the game doesn't explicitly let you know when you've reached the `CitizenUnit` limit, and will just carry on with things quietly failing in the background (at least until you notice the symptoms, such as 0/0 buildings and public transport vehicles unable to carry any passengers).
+
+Unfortunately, at this stage, there's no 'fix' for the `CitizenUnit` limit; it's just an inherent upper limit of the game.
+
 ### Why do my buildings keep disappearing after I place them?
 Firstly, make sure that you're not using Plop the Growables as well as this mod.
 Then, make sure that you **either**:
