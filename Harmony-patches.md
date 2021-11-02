@@ -53,6 +53,12 @@ This is a **Prefix** patch with standard priority, that **may or may not preempt
 
 This patch ensures that Ploppable RICO buildings aren't collapsed by disasters (unless the player has changed that option).
 
+# EconomyManager
+### EconomyManager.OnAddResource
+_EconomyManager.Resource resource, ref int amount, ItemClass.Service service, ItemClass.SubService subService, ItemClass.Level level_
+
+This is a **Postfix** patch that checks if `amount` is negative, and if so, inverts it (makes it positive).  This is to fix a game bug where private building income (tax revenue) can sometimes be negative for buildings with large numbers of households.
+
 # IndustrialBuildingAI
 ### IndustrialBuildingAI.SimulationStep
 _ushort buildingID, ref Building buildingData, ref Building.Frame frameData_
