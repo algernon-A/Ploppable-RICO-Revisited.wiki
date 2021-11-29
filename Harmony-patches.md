@@ -90,8 +90,8 @@ This is a **Postfix** patch to implement the 'too few services' complaint suppre
 
 ### LevelUpWrapper.OnCalculateOfficeLevelUp
 This is a **Postfix** patch to implement the 'too few services' complaint suppression option for office buildings.
-### LevelUpWrapper.OnCalculateResidentialLevelUp
 
+### LevelUpWrapper.OnCalculateResidentialLevelUp
 This is a **Postfix** patch to implement the 'low land value' complaint suppression option for residential buildings.
 
 # OfficeBuildingAI
