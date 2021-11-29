@@ -13,7 +13,7 @@ The game has a hardcoded limit of 524,287 `CitzenUnits`; once this limit is reac
 ### What happens when you reach the `CitizenUnit` limit?
 Unfortunately, unlike some of the other limits, the game doesn't notify you when you've reached the `CitizenUnit` limit; it just carries on, quietly failing in the background.  Usually the first symptom that players notice is **residential buildings with 0/0 households**.  When  they notice this, closer examination would also probably reveal that there are other (less obvious) symptoms as well.
 
-Specific symptoms of running out of `CitizenUnits` include:
+Specific symptoms of running out of `CitizenUnits` include (but are not limited to):
 * Residential buildings showing 0/0 households
 * Workplaces with fewer jobs available than they should have
 * Commercial and/or entertainment buildings with no visitors
