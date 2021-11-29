@@ -81,6 +81,15 @@ instance.m_currentBuildIndex++;
 ```
 The custom method implements the [Growable buildings can survive without required district specializations](https://github.com/algernon-A/Ploppable-RICO-Revisited/wiki/Options-panel:-growable-options#growable-buildings-can-survive-without-required-district-specializations) functionality.
 
+# LevelUpWrapper
+### LevelUpWrapper.OnCalculateResidentialLevelUp
+### LevelUpWrapper.OnCalculateCommercialLevelUp
+These are **Postfix** patches to implement the 'low land value' complaint suppression option.
+
+### LevelUpWrapper.OnCalculateOfficeLevelUp
+### LevelUpWrapper.OnCalculateIndustrialLevelUp
+These are **Postfix** patches to implement the 'too few services' complaint suppression option.
+
 # OfficeBuildingAI
 ### OfficeBuildingAI.SimulationStep
 _ushort buildingID, ref Building buildingData, ref Building.Frame frameData_
