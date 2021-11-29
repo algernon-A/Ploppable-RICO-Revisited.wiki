@@ -29,7 +29,7 @@ There are a large number of commercial shopfronts available on the Steam Worksho
 There are also 'modular' building collections (e.g. Smilie's Mixed Use sets) where you have entire buildings designed to be placed _above_ other buildings with matching footprints, so you can have e.g. a commercial building for lower floors and a residential building for upper floors - the end result is two buildings that look and function as though they are one single mixed-use building.
 
 ### Why am I seeing buildings with 0/0 households or workplaces?
-Because you've reached the game's `CitizenUnit` limit.  Not that this is not the same as citizens (population)'  `CitizenUnits` are an internal game data structure that's used to help manage citizens, and are used in buildings, vehicles, and other places in the game where the game needs to manage people (not just citizens, but also visitors such as tourists and 'temporary' cims such as emergency services workers).
+Because you've reached the game's `CitizenUnit` limit.  Note that this is not the same as citizens (population):  `CitizenUnits` are an internal game data structure that's used to help manage citizens, and are used in buildings, vehicles, and other places in the game where the game needs to manage people (not just citizens, but also visitors such as tourists and 'temporary' cims such as emergency services workers).
 
 For more information, see the [page on the CitizenUnit limit](CitizenUnit-limit).
 
