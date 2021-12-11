@@ -3,6 +3,7 @@
 * [Can a building be mixed-use (e.g. commercial and residential in the same building)?](#can-a-building-be-mixed-use-eg-commercial-and-residential-in-the-same-building)
 * [Why am I seeing buildings with 0/0 households or workplaces?](#why-am-i-seeing-buildings-with-00-households-or-workplaces)
 * [Why do my buildings keep disappearing after I place them?](#why-do-my-buildings-keep-disappearing-after-i-place-them)
+* [Why is my residential demand so high after I place RICO employment (Industrial/Commercial/Office) buildings](?
 * [Why can't I make buildings larger than 4x4 growable?](#why-cant-i-make-buildings-larger-than-4x4-growable)
 * [How do I make my RICO buildings visible in Building Themes?](#how-do-i-make-my-rico-buildings-visible-in-building-themes)
 
@@ -38,6 +39,9 @@ Firstly, make sure that you're not using Plop the Growables as well as this mod.
 Then, make sure that you **either**:
 1. Only plop the buildings in a zoned area with the relevant zone type for that building (including with any applicable district specializations), **OR**
 2. Have selected the 'Growable buildings can survive outside of the correct zone' options in the [Growable options](Options-panel-growable-options) panel.
+
+### Why is my residential demand so high after I place RICO employment (Industrial/Commercial/Office) buildings?
+See the page on [Residential demand](Residential demand).
 
 ### Why can't I make buildings larger than 4x4 growable?
 This is a game limitation, and not a Ploppable RICO issue.  See the pages on [growables and ploppables](Growables-and-Ploppables) and ['growable RICO']('Growable'-RICO) for more information.
