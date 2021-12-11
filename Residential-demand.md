@@ -24,4 +24,5 @@ Which means that your new residential capacity doesn't match the new workplaces.
 There are two main responses to this:
 1. Place RICO buildings of higher residential levels, and/or
 1. Educate your population, encourage buildings to level up with approriate levels of service provision and beautification, and wait it out.
+
 In either case, you should hold off on placing any more RICO workplace buildings until the situation has stablized.
