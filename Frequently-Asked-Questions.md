@@ -41,7 +41,7 @@ Then, make sure that you **either**:
 2. Have selected the 'Growable buildings can survive outside of the correct zone' options in the [Growable options](Options-panel-growable-options) panel.
 
 ### Why is my residential demand so high after I place RICO employment (Industrial/Commercial/Office) buildings?
-See the page on [Residential demand](Residential demand).
+See the page on [Residential demand](Residential-demand).
 
 ### Why can't I make buildings larger than 4x4 growable?
 This is a game limitation, and not a Ploppable RICO issue.  See the pages on [growables and ploppables](Growables-and-Ploppables) and ['growable RICO']('Growable'-RICO) for more information.
