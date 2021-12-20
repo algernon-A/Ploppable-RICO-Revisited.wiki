@@ -43,6 +43,11 @@ Then, make sure that you **either**:
 ### Why is my residential demand so high after I place RICO employment (Industrial/Commercial/Office) buildings?
 See the page on [Residential demand](Residential-demand).
 
+### Why doesn't placing RICO commercial buildings with high worker counts seem to reduce my commercial demand?
+Commercial demand is only partially satisfied by commercial workplace counts; to properly reduce commercial demand, you need visitor/shopping places.  With Ploppable RICO on its own, the game will only allocate the standard number of visitor places to each building, which may not be enough to make noticeable reduction in demand if your visitor places aren't keeping up with your population.
+
+You can address this by making sure you build parks and other entertainment buildings to provide additional visitor places, or by using a Realistic Population mod to better balance out the visitor numbers for commercial buildings.
+
 ### Why can't I make buildings larger than 4x4 growable?
 This is a game limitation, and not a Ploppable RICO issue.  See the pages on [growables and ploppables](Growables-and-Ploppables) and ['growable RICO']('Growable'-RICO) for more information.
 
