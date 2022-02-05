@@ -3,7 +3,7 @@
 * [Can a building be mixed-use (e.g. commercial and residential in the same building)?](#can-a-building-be-mixed-use-eg-commercial-and-residential-in-the-same-building)
 * [Why am I seeing buildings with 0/0 households or workplaces?](#why-am-i-seeing-buildings-with-00-households-or-workplaces)
 * [Why do my buildings keep disappearing after I place them?](#why-do-my-buildings-keep-disappearing-after-i-place-them)
-* [Why don't my buildings disappear when I remove or change the zoning underneath them?]
+* [Why don't my buildings disappear when I remove or change the zoning underneath them?](#why-dont-my-buildings-disappear-when-i-remove-or-change-the-zoning-underneath-them)
 * [Why is my residential demand so high after I place RICO employment (Industrial/Commercial/Office) buildings](#why-is-my-residential-demand-so-high-after-i-place-rico-employment-industrialcommercialoffice-buildings)
 * [Why doesn't placing RICO commercial buildings with high worker counts seem to reduce my commercial demand](#why-doesnt-placing-rico-commercial-buildings-with-high-worker-counts-seem-to-reduce-my-commercial-demand)
 * [Why can't I make buildings larger than 4x4 growable?](#why-cant-i-make-buildings-larger-than-4x4-growable)
